@@ -94,6 +94,86 @@
         .code-gradient {
             color: #38BDF8;
         }
+
+        /* Profitize Visual & Motion System */
+        ::selection {
+            background: rgba(79, 70, 229, 0.35);
+            color: #F8FAFC;
+        }
+        h1, h2, h3, .font-heading {
+            letter-spacing: -0.025em;
+            font-feature-settings: "ss01", "cv01";
+        }
+        .profitize-aurora {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .profitize-aurora::before,
+        .profitize-aurora::after {
+            content: "";
+            position: absolute;
+            width: 55vw;
+            height: 55vw;
+            max-width: 720px;
+            max-height: 720px;
+            border-radius: 9999px;
+            filter: blur(110px);
+            opacity: 0.2;
+            will-change: transform;
+        }
+        .profitize-aurora::before {
+            top: -18%;
+            left: -12%;
+            background: radial-gradient(circle, rgba(79, 70, 229, 0.85), transparent 65%);
+            animation: profitize-orb-a 18s ease-in-out infinite alternate;
+        }
+        .profitize-aurora::after {
+            bottom: -18%;
+            right: -10%;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.7), transparent 65%);
+            animation: profitize-orb-b 22s ease-in-out infinite alternate;
+        }
+        @keyframes profitize-orb-a {
+            0% { transform: translate3d(0, 0, 0) scale(1); }
+            100% { transform: translate3d(8vw, 6vh, 0) scale(1.12); }
+        }
+        @keyframes profitize-orb-b {
+            0% { transform: translate3d(0, 0, 0) scale(1); }
+            100% { transform: translate3d(-7vw, -5vh, 0) scale(1.1); }
+        }
+        .profitize-spotlight {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+        }
+        .profitize-spotlight::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            background: radial-gradient(420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(79, 70, 229, 0.14), transparent 60%);
+            z-index: 1;
+        }
+        .profitize-spotlight:hover::before {
+            opacity: 1;
+        }
+        a[class*="bg-"], button[class*="bg-"] {
+            transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, background-color 0.2s ease, border-color 0.2s ease;
+        }
+        a[class*="bg-"]:active, button[class*="bg-"]:active {
+            transform: scale(0.98);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .profitize-aurora::before,
+            .profitize-aurora::after {
+                animation: none !important;
+            }
+        }
     </style>
 
   <link rel="canonical" href="https://davirian.dev/">
@@ -527,6 +607,115 @@
                         <span class="text-[11px] text-center text-slate-400">Entrega rápida em até 48 horas · 100% no seu nome</span>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Kairo: Projetos Selecionados (Trabalho que roda sozinho) -->
+    <section id="projetos-selecionados" class="py-20 border-t border-dark-border relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-mono tracking-widest text-indigo-400 uppercase">01 / PROJETOS SELECIONADOS</span>
+                    <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-white mt-2 tracking-tight uppercase">
+                        TRABALHO QUE RODA SOZINHO<span class="text-indigo-500">.</span>
+                    </h2>
+                </div>
+                <a href="#projetos" class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-wider text-slate-300 hover:text-white uppercase transition-colors">
+                    TODOS OS PROJETOS <span>→</span>
+                </a>
+            </div>
+
+            <!-- Barra de Filtros + Busca Instantânea (Estilo Kairo) -->
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-8 border-b border-dark-border">
+                <div class="flex flex-wrap items-center gap-2" id="kairo-filters">
+                    <button type="button" data-filter="all" class="kairo-tab active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 transition-all">Todos</button>
+                    <button type="button" data-filter="agentes" class="kairo-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white border border-transparent hover:border-dark-border transition-all">Agentes &amp; Bots</button>
+                    <button type="button" data-filter="saas" class="kairo-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white border border-transparent hover:border-dark-border transition-all">SaaS &amp; Web</button>
+                    <button type="button" data-filter="ecommerce" class="kairo-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white border border-transparent hover:border-dark-border transition-all">E-commerce</button>
+                </div>
+                <div class="relative w-full md:w-64">
+                    <input type="text" id="kairo-search" placeholder="Buscar nome ou categoria..." class="w-full bg-dark-card border border-dark-border focus:border-indigo-500/60 rounded-lg px-3.5 py-2 text-xs text-slate-200 placeholder-slate-500 outline-none transition-colors">
+                </div>
+            </div>
+
+            <!-- Grid de Cards Numerados Kairo -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5" id="kairo-grid">
+                <a href="https://bot.davirian.live" target="_blank" rel="noopener noreferrer" data-category="agentes" data-title="davi bot yt agentes ia cortes whisper" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-gradient-to-br from-indigo-950/80 via-dark-base to-cyan-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
+                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">Agente Autônomo</span>
+                            <div class="text-xs font-mono text-slate-300">Cortes IA + Whisper + SEO Viral</div>
+                        </div>
+                    </div>
+                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-2xl font-heading font-extrabold text-indigo-400">01</span>
+                            <div>
+                                <div class="text-sm font-heading font-bold text-white uppercase">DAVI BOT YT</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase">AGENTES / 2026</div>
+                            </div>
+                        </div>
+                        <span class="text-slate-500 group-hover:text-indigo-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/davirian-dev/rian-bot-zap" target="_blank" rel="noopener noreferrer" data-category="agentes" data-title="rian bot zap whatsapp automacao pix" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-gradient-to-br from-emerald-950/80 via-dark-base to-teal-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
+                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">WhatsApp 24/7</span>
+                            <div class="text-xs font-mono text-slate-300">Cobrança Pix + Gestão de Grupos</div>
+                        </div>
+                    </div>
+                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-2xl font-heading font-extrabold text-emerald-400">02</span>
+                            <div>
+                                <div class="text-sm font-heading font-bold text-white uppercase">RIAN BOT ZAP</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase">AUTOMAÇÃO / 2026</div>
+                            </div>
+                        </div>
+                        <span class="text-slate-500 group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+                    </div>
+                </a>
+
+                <a href="https://loja.davirian.live" target="_blank" rel="noopener noreferrer" data-category="ecommerce" data-title="futstore brasil ecommerce loja camisas" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-gradient-to-br from-amber-950/70 via-dark-base to-emerald-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
+                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">E-commerce</span>
+                            <div class="text-xs font-mono text-slate-300">Loja Oficial + Painel de Sócios</div>
+                        </div>
+                    </div>
+                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-2xl font-heading font-extrabold text-amber-400">03</span>
+                            <div>
+                                <div class="text-sm font-heading font-bold text-white uppercase">FUTSTORE BRASIL</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase">LOJA / 2026</div>
+                            </div>
+                        </div>
+                        <span class="text-slate-500 group-hover:text-amber-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+                    </div>
+                </a>
+
+                <a href="https://bolanarede.davirian.live" target="_blank" rel="noopener noreferrer" data-category="saas" data-title="bola na rede saas simulador futebol" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-gradient-to-br from-cyan-950/80 via-dark-base to-indigo-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
+                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">App Web / SaaS</span>
+                            <div class="text-xs font-mono text-slate-300">Simulador Interativo em Tempo Real</div>
+                        </div>
+                    </div>
+                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-2xl font-heading font-extrabold text-cyan-400">04</span>
+                            <div>
+                                <div class="text-sm font-heading font-bold text-white uppercase">BOLA NA REDE</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase">SAAS / 2026</div>
+                            </div>
+                        </div>
+                        <span class="text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
@@ -1474,6 +1663,53 @@
               clearProps: 'transform,opacity'
             });
           }
+
+          // Profitize Aurora & Spotlight Hover
+          if (!document.querySelector('.profitize-aurora')) {
+            const aurora = document.createElement('div');
+            aurora.className = 'profitize-aurora';
+            aurora.setAttribute('aria-hidden', 'true');
+            document.body.prepend(aurora);
+          }
+          document.querySelectorAll('.glow-card, [class*="rounded-2xl"][class*="border"], [class*="rounded-3xl"][class*="border"]').forEach(function (card) {
+            card.classList.add('profitize-spotlight');
+            card.addEventListener('pointermove', function (e) {
+              const rect = card.getBoundingClientRect();
+              card.style.setProperty('--mouse-x', (e.clientX - rect.left) + 'px');
+              card.style.setProperty('--mouse-y', (e.clientY - rect.top) + 'px');
+            });
+          });
+
+          // Kairo: Filtros por categoria e busca instantânea
+          const kairoTabs = document.querySelectorAll('.kairo-tab');
+          const kairoSearch = document.getElementById('kairo-search');
+          const kairoCards = document.querySelectorAll('.kairo-card');
+          let activeFilter = 'all';
+
+          function filterKairoCards() {
+            const q = (kairoSearch?.value || '').trim().toLowerCase();
+            kairoCards.forEach(function (card) {
+              const cat = card.getAttribute('data-category') || '';
+              const title = card.getAttribute('data-title') || '';
+              const matchesCat = activeFilter === 'all' || cat === activeFilter;
+              const matchesQuery = !q || title.includes(q) || cat.includes(q);
+              card.style.display = matchesCat && matchesQuery ? '' : 'none';
+            });
+          }
+
+          kairoTabs.forEach(function (tab) {
+            tab.addEventListener('click', function () {
+              activeFilter = tab.getAttribute('data-filter') || 'all';
+              kairoTabs.forEach(function (t) {
+                t.classList.remove('bg-indigo-500/20', 'text-indigo-300', 'border-indigo-500/40');
+                t.classList.add('text-slate-400', 'border-transparent');
+              });
+              tab.classList.add('bg-indigo-500/20', 'text-indigo-300', 'border-indigo-500/40');
+              tab.classList.remove('text-slate-400', 'border-transparent');
+              filterKairoCards();
+            });
+          });
+          kairoSearch?.addEventListener('input', filterKairoCards);
         });
       })();
     </script>
