@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
   <!-- Google tag (gtag.js) - carregamento leve (idle/interacao) -->
@@ -235,1530 +235,331 @@
       transform: translateX(100%);
     }
   </style>
+
+  <!-- Portfolio dev aprovado 16/12/2026: estilo da previa (corpo novo, head ao vivo preservado) -->
+<style>
+:root{
+  --bg:#0a1128; --bg2:#0d1738; --card:rgba(255,255,255,.055); --line:rgba(255,255,255,.13);
+  --txt:#eef2ff; --mut:#a7b3d9; --acc:#38e1a5; --acc2:#5b8cff; --gold:#ffc94d;
+  --r:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1100px 600px at 85% -10%,#1b2f6e 0,transparent 60%),radial-gradient(800px 500px at -10% 30%,#123a4d 0,transparent 55%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav{position:sticky;top:12px;z-index:50;margin:12px auto 0;max-width:1120px;padding:0 20px}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-radius:999px}
+.logo{font-weight:900;letter-spacing:.02em}.logo b{color:var(--acc)}
+.nav-links{display:none;gap:22px;font-size:.92rem;color:var(--mut)}
+.nav-links a:hover{color:var(--txt)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#04241a;font-weight:800;padding:12px 22px;border-radius:999px;transition:transform .25s ease,box-shadow .25s ease;box-shadow:0 8px 28px rgba(56,225,165,.28);border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line);box-shadow:none}
+.btn.small{padding:9px 18px;font-size:.9rem}
+.hero{padding:56px 20px 30px;display:grid;gap:34px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;color:var(--acc);border:1px solid rgba(56,225,165,.4);background:rgba(56,225,165,.08);padding:7px 14px;border-radius:999px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font-size:clamp(3.4rem,13vw,7.2rem);line-height:.95;font-weight:950;letter-spacing:-.02em;text-transform:uppercase;margin:18px 0 6px}
+h1 .out{display:block;color:transparent;-webkit-text-stroke:2px var(--txt)}
+h1 .grn{display:block;color:var(--acc)}
+.hero-sub{font-size:clamp(1.15rem,3.4vw,1.55rem);font-weight:750;max-width:34ch}
+.hero-p{color:var(--mut);max-width:56ch;margin-top:10px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-photo{position:relative;transform:rotate(2deg)}
+.hero-photo img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:var(--r);display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(180deg,transparent 55%,rgba(10,17,40,.75));pointer-events:none}
+.sticker{position:absolute;z-index:2;font-weight:850;font-size:.85rem;padding:9px 15px;border-radius:999px;background:rgba(13,23,56,.82);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.sticker.s1{top:16px;left:10px;transform:rotate(-4deg)}
+.sticker.s2{bottom:18px;right:14px;color:var(--gold)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 8px}
+.num{padding:20px 14px;text-align:center}
+.num b{display:block;font-size:clamp(1.7rem,6vw,2.6rem);font-weight:950;color:var(--acc);line-height:1}
+.num span{font-size:.82rem;color:var(--mut);font-weight:650}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:13px 0;margin:34px 0 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite;font-weight:850;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.marquee b{color:var(--txt)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:64px 20px 8px;scroll-margin-top:76px}
+.kicker{font-size:.8rem;font-weight:850;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+h2{font-size:clamp(2rem,6.5vw,3.2rem);font-weight:950;line-height:1.05;letter-spacing:-.015em;margin:10px 0 12px;text-transform:uppercase}
+.lead{color:var(--mut);max-width:62ch}
+.stack{margin-top:34px;display:grid;gap:22px}
+.pcard{position:sticky;border-radius:26px;padding:30px 26px;border:1px solid var(--line);background:linear-gradient(150deg,var(--c1),var(--c2));box-shadow:0 -14px 44px rgba(0,0,0,.45);min-height:300px;display:flex;flex-direction:column}
+.pcard:nth-child(1){top:86px}.pcard:nth-child(2){top:100px}.pcard:nth-child(3){top:114px}.pcard:nth-child(4){top:128px}.pcard:nth-child(5){top:142px}
+.pcard .tag{align-self:flex-start;font-size:.75rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px}
+.pcard h3{font-size:clamp(1.9rem,6vw,2.9rem);font-weight:950;line-height:1.02;margin:16px 0 10px}
+.pcard p{color:rgba(238,242,255,.88);max-width:58ch}
+.pcard .meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.pcard .meta span{font-size:.8rem;font-weight:700;background:rgba(10,17,40,.35);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px}
+.pcard .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.pcard .url{font-weight:800;color:rgba(255,255,255,.85);font-size:.95rem}
+.pcard .go{background:#fff;color:#0a1128;font-weight:850;padding:11px 20px;border-radius:999px;transition:transform .25s ease}
+.pcard .go:hover{transform:translateY(-2px)}
+.bento{display:grid;grid-template-columns:1fr;gap:14px;margin-top:32px}
+.bcell{padding:26px;transition:transform .3s ease,border-color .3s ease}
+.bcell:hover{transform:translateY(-4px);border-color:rgba(56,225,165,.45)}
+.bcell .ico{font-size:1.7rem}
+.bcell h3{font-size:1.28rem;font-weight:880;margin:12px 0 8px}
+.bcell p{color:var(--mut);font-size:.96rem}
+.bcell ul{list-style:none;margin-top:14px;display:grid;gap:7px;font-size:.92rem}
+.bcell li::before{content:"✓ ";color:var(--acc);font-weight:900}
+.bcell .from{margin-top:16px;font-weight:850;color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{padding:10px 17px;border-radius:999px;font-weight:750;font-size:.92rem}
+.sim{margin-top:32px;padding:28px 24px}
+.sim label{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:16px;margin-bottom:12px;cursor:pointer;transition:border-color .25s ease,background .25s ease}
+.sim label:has(input:checked){border-color:rgba(56,225,165,.6);background:rgba(56,225,165,.07)}
+.sim input{width:22px;height:22px;accent-color:var(--acc);margin-top:2px;flex:none}
+.sim .mod{flex:1}.sim .mod b{display:block;font-size:1.02rem}
+.sim .mod small{color:var(--mut)}
+.sim .price{font-weight:900;color:var(--gold);white-space:nowrap}
+.sim-total{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:20px;padding-top:20px;border-top:1px dashed var(--line)}
+.sim-total b{font-size:2rem;font-weight:950;color:var(--acc)}
+.sim-total small{display:block;color:var(--mut);font-weight:650}
+.about{display:grid;gap:24px;margin-top:30px}
+.about .glass{padding:28px}
+.about p{color:var(--mut);margin-bottom:12px}.about p b{color:var(--txt)}
+.final{text-align:center;padding:70px 20px 30px}
+.final h2{font-size:clamp(2.4rem,9vw,4.4rem)}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:28px 20px 110px;color:var(--mut);font-size:.9rem;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer a:hover{color:var(--txt)}
+.cta-bar{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:flex;gap:10px;padding:10px;border-radius:999px;background:rgba(13,23,56,.88);border:1px solid var(--line);backdrop-filter:blur(16px)}
+.cta-bar .btn{flex:1;justify-content:center;padding:14px}
+@media(min-width:820px){
+  .nav-links{display:flex}
+  .hero{grid-template-columns:1.15fr .85fr;align-items:center;padding-top:70px}
+  .bento{grid-template-columns:repeat(3,1fr)}
+  .bcell.wide{grid-column:span 2}
+  .about{grid-template-columns:1.2fr .8fr}
+  .cta-bar{display:none}
+  footer{padding:28px 20px 34px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
 </head>
-<body class="font-sans antialiased min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white relative bg-[#080B11] bg-grain-overlay">
-    <!-- Padrão Profitize: Canvas2D Aurora Orgânica de Fundo -->
-    <canvas id="profitize-aurora-canvas" class="fixed inset-0 pointer-events-none z-[-1] opacity-45"></canvas>
-
-    <!-- Barra de Navegação -->
-    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#080B11]/80 border-b border-dark-border">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center font-heading font-extrabold text-white text-lg shadow-lg group-hover:scale-105 transition-transform">
-                    DR
-                </div>
-                <div>
-                    <span class="font-heading font-bold text-white text-lg block leading-tight">Davi Rian</span>
-                    <span class="text-[11px] text-slate-400 font-mono tracking-wider">SOFTWARE & TECH FOUNDER</span>
-                </div>
-            </a>
-
-            <!-- Links Desktop -->
-            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-                <a href="#servicos" class="hover:text-white transition-colors">Serviços</a>
-                <a href="#cases" class="hover:text-white transition-colors">Cases Reais</a>
-                <a href="#em-breve" class="text-amber-400 hover:text-amber-300 transition-colors flex items-center gap-1 font-semibold">
-                    <span>Projetos Por Vir</span>
-                    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-                </a>
-                <a href="#afiliados" class="text-rose-400 hover:text-rose-300 transition-colors flex items-center gap-1 font-semibold">
-                    <span>Grupos de Achadinhos 🛍️</span>
-                </a>
-                <a href="#calculadora" class="hover:text-white transition-colors">Simulador</a>
-                <a href="#sobre" class="hover:text-white transition-colors">Sobre</a>
-            </nav>
-
-            <!-- Botão Orçamento -->
-            <div class="flex items-center gap-3">
-                <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Acessei%20seu%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20projeto." target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-indigo-600/30 transition-all hover:scale-[1.02] active:scale-[0.98]">
-                    <i data-lucide="message-square" class="w-4 h-4"></i>
-                    <span>Iniciar Projeto</span>
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Coluna de Texto -->
-                <div class="lg:col-span-7 text-center lg:text-left">
-                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-6">
-                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                            <span>Disponível para novos projetos corporativos</span>
-                        </div>
-                        <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 text-xs font-semibold">
-                            <span>🎓</span>
-                            <span>Estudante Tech Uniasselvi</span>
-                        </div>
-                    </div>
-
-                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-heading font-extrabold text-white tracking-tight leading-[1.15] mb-6">
-                        Tire suas ideias do papel com <span class="code-gradient">sites sob medida para seu nicho</span>.
-                    </h1>
-
-                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-6 max-w-xl mx-auto lg:mx-0">
-                        Atendo <strong>todos os nichos</strong>: criadores de conteúdo, profissionais liberais (advogados, médicos, consultores), e-commerce e público adulto (+18). Crio seu <strong>site profissional</strong>, <strong>link de bio completo</strong>, <strong>bots de WhatsApp/Telegram para gerenciar grupos e vender no automático com Pix</strong>, além de <strong>edição de vídeos para Reels e TikTok</strong>.
-                    </p>
-
-                    <!-- Tags de Nichos Atendidos -->
-                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 mb-8">
-                        <span class="text-xs bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-3 py-1 rounded-full font-semibold">⚖️ Advogados & Consultores</span>
-                        <span class="text-xs bg-pink-500/10 text-pink-300 border border-pink-500/20 px-3 py-1 rounded-full font-semibold">🔥 Criadores & +18 VIP</span>
-                        <span class="text-xs bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 px-3 py-1 rounded-full font-semibold">🛍️ Lojas & Delivery Local</span>
-                        <span class="text-xs bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 px-3 py-1 rounded-full font-semibold">🎮 Games & Futebol</span>
-                    </div>
-
-                    <!-- CTAs -->
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
-                        <a href="https://wa.me/557196815876?text=Fala%20Davi!%20Quero%20conversar%20sobre%20um%20projeto%20de%20tecnologia." target="_blank" rel="noopener" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-xl shadow-indigo-600/25 transition-all hover:scale-[1.02]">
-                            <i data-lucide="send" class="w-4 h-4"></i>
-                            <span>Falar Diretamente Comigo</span>
-                        </a>
-
-                        <a href="#cases" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-dark-card border border-dark-border hover:border-slate-600 text-slate-200 font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition-all hover:bg-dark-hover">
-                            <i data-lucide="code-2" class="w-4 h-4 text-indigo-400"></i>
-                            <span>Ver Cases Reais</span>
-                        </a>
-                    </div>
-
-                    <!-- Métricas / Prova -->
-                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-dark-border/80 max-w-md mx-auto lg:mx-0 text-left">
-                        <div>
-                            <div class="text-2xl sm:text-3xl font-extrabold text-white font-heading">+5</div>
-                            <div class="text-xs text-slate-400">Projetos Ativos</div>
-                        </div>
-                        <div>
-                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-heading">100%</div>
-                            <div class="text-xs text-slate-400">Focado em ROI</div>
-                        </div>
-                        <div>
-                            <div class="text-2xl sm:text-3xl font-extrabold text-indigo-400 font-heading">24/7</div>
-                            <div class="text-xs text-slate-400">Bots Automatizados</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Coluna Visual / Foto e Card Tech -->
-                <div class="lg:col-span-5 flex justify-center">
-                    <div class="relative w-full max-w-sm sm:max-w-md">
-                        <!-- Efeito de brilho de fundo -->
-                        <div class="absolute -inset-2 rounded-3xl bg-gradient-to-r from-indigo-600 to-cyan-500 opacity-35 blur-2xl"></div>
-
-                        <!-- Card de Perfil com Foto Corporativa -->
-                        <div class="relative rounded-3xl bg-dark-card border border-dark-border p-5 shadow-2xl overflow-hidden">
-                            <div class="relative aspect-[4/5] rounded-2xl overflow-hidden mb-5 border border-dark-border bg-slate-900">
-                                <img src="./assets/davi_dev_corporate_multimonitor.webp" alt="Davi Rian - Software Developer" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-transparent to-transparent opacity-80"></div>
-                                <div class="absolute bottom-3 left-3 right-3 bg-[#080B11]/90 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center justify-between">
-                                    <div>
-                                        <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                                            <span>Davi Rian</span>
-                                            <span class="w-2 h-2 rounded-full bg-emerald-400" title="Online"></span>
-                                        </div>
-                                        <div class="text-[10px] text-slate-400 font-mono">Full-Stack & Automações</div>
-                                    </div>
-                                    <span class="text-[11px] font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md border border-indigo-500/30">Senior Lead</span>
-                                </div>
-                            </div>
-
-                            <!-- Snippet de Código Flutuante -->
-                            <div class="p-3.5 rounded-xl bg-[#06080D] border border-dark-border text-xs font-mono text-slate-300">
-                                <div class="flex items-center justify-between text-[11px] text-slate-500 mb-2 pb-1.5 border-b border-dark-border">
-                                    <span class="flex items-center gap-1.5">
-                                        <span class="w-2 h-2 rounded-full bg-red-500"></span>
-                                        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-                                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                                    </span>
-                                    <span>davi-system.ts</span>
-                                </div>
-                                <p><span class="text-indigo-400">const</span> engineer = {</p>
-                                <p class="pl-4">name: <span class="text-emerald-400">"Davi Rian"</span>,</p>
-                                <p class="pl-4">stack: <span class="text-amber-300">["Node.js", "Python", "React", "AI"]</span>,</p>
-                                <p class="pl-4">focus: <span class="text-cyan-400">"High-Performance & Conversion"</span></p>
-                                <p>};</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção de Serviços -->
-    <section class="py-20 border-t border-dark-border bg-dark-card/40" id="servicos">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="text-xs font-bold tracking-widest text-indigo-400 uppercase bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Tire Suas Ideias do Papel</span>
-                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-white mt-3 mb-4">Serviços completos para acelerar seus resultados</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Links de bio profissionais, sites rápidos, bots de vendas e grupos, edição de vídeo com IA e gestão de redes sociais.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Serviço 1: Link da Bio Profissional -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-pink-500/15 border border-pink-500/30 text-pink-400 flex items-center justify-center mb-5">
-                            <i data-lucide="share-2" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Link de Bio Profissional</h3>
-                            <span class="text-[10px] font-bold text-pink-400 bg-pink-500/15 border border-pink-500/30 px-2 py-0.5 rounded uppercase">Identidade Visual</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Sua central personalizada para Instagram, TikTok e redes. Reúna todas as suas redes sociais, canais, produtos e contatos em um link ultra-rápido, personalizado e com domínio próprio.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Layout responsivo e elegante para celular</li>
-                            <li class="flex items-center gap-2">✓ Botões animados com rastreamento de cliques</li>
-                            <li class="flex items-center gap-2">✓ Integração direta com WhatsApp, Telegram e YouTube</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20um%20Link%20de%20Bio%20Profissional%20personalizado%20para%20as%20minhas%20redes%20sociais." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-pink-500/15 hover:bg-pink-500/25 border border-pink-500/30 text-pink-400 hover:text-pink-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Fazer Meu Link de Bio</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 2: Bots de WhatsApp & Telegram (Grupos e Vendas) -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mb-5">
-                            <i data-lucide="bot" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Bots WhatsApp & Telegram</h3>
-                            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded uppercase">Mais Pedido</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Gerenciamento automático de grupos (boas-vindas, anti-spam, expulsão) e automações de vendas completas: venda no 1x1 com triagem inteligente ou funil 100% no automático com Pix imediato.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Vendas no automático com QR Code Pix instantâneo</li>
-                            <li class="flex items-center gap-2">✓ Moderação e gestão de grupos no WhatsApp e Telegram</li>
-                            <li class="flex items-center gap-2">✓ Atendimento 24/7 sem necessidade de celular ligado</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Preciso%20de%20um%20Bot%20para%20gerenciar%20grupos%20ou%20vendas%20(1x1%20ou%20autom%C3%A1tico)%20no%20WhatsApp%2FTelegram." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-400 hover:text-emerald-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Solicitar Bot de Vendas/Grupos</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 3: Criação de Sites & Landing Pages -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-indigo-500/15 border border-indigo-500/30 text-indigo-400 flex items-center justify-center mb-5">
-                            <i data-lucide="layout" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Criação de Sites & LPs</h3>
-                            <span class="text-[10px] font-bold text-indigo-400 bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 rounded uppercase">Alta Conversão</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Faço seu site institucional, landing page de produtos ou página de vendas sob medida. Carregamento instantâneo, visual moderno, adaptado para celular e preparado para converter visitantes em clientes.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Hospedagem na nuvem com entrega em até 48 horas</li>
-                            <li class="flex items-center gap-2">✓ Botões de WhatsApp com mensagens pré-formatadas</li>
-                            <li class="flex items-center gap-2">✓ Nota máxima no Google PageSpeed e conformidade LGPD</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Gostaria%20de%20fazer%20um%20site%20ou%20landing%20page%20para%20o%20meu%20projeto." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/30 text-indigo-400 hover:text-indigo-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Fazer Meu Site</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 4: Edição de Vídeo Profissional & Cortes Virais -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-purple-500/15 border border-purple-500/30 text-purple-400 flex items-center justify-center mb-5">
-                            <i data-lucide="video" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Edição de Vídeo & Cortes</h3>
-                            <span class="text-[10px] font-bold text-purple-400 bg-purple-500/15 border border-purple-500/30 px-2 py-0.5 rounded uppercase">Alta Retenção</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Edição profissional para Reels, TikToks, Shorts e vídeos para YouTube. Cortes dinâmicos, efeitos visuais, sonorização, enquadramento 9:16 e legendas automáticas sincronizadas via Whisper IA.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Ritmo rápido e ganchos magnéticos para viralizar</li>
-                            <li class="flex items-center gap-2">✓ Legendas coloridas sincronizadas palavra por palavra</li>
-                            <li class="flex items-center gap-2">✓ Pacotes avulsos ou mensais para criadores e marcas</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20contratar%20sua%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20e%20cortes%20para%20minhas%20redes." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 border border-purple-500/30 text-purple-400 hover:text-purple-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Contratar Edição de Vídeo</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 5: Gestão Estratégica de Redes Sociais -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-400 flex items-center justify-center mb-5">
-                            <i data-lucide="trending-up" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Gestão de Perfis & Redes</h3>
-                            <span class="text-[10px] font-bold text-cyan-400 bg-cyan-500/15 border border-cyan-500/30 px-2 py-0.5 rounded uppercase">Crescimento</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Gerenciamento completo do seu perfil no Instagram, TikTok e YouTube. Otimização de bio, estratégia de conteúdo, programação de postagens, engajamento com público e esteira de funil de vendas.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Posicionamento profissional com foco em autoridade</li>
-                            <li class="flex items-center gap-2">✓ Cronograma semanal de postagens e stories</li>
-                            <li class="flex items-center gap-2">✓ Alinhamento estratégico com links e produtos</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Gostaria%20de%20uma%20gest%C3%A3o%20estrat%C3%A9gica%20para%20os%20meus%20perfis%20nas%20redes%20sociais." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-400 hover:text-cyan-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Gerenciar Minhas Redes</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 6: Criação de Jogos Simples & Dinâmicas Web -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-yellow-500/15 border border-yellow-500/30 text-yellow-400 flex items-center justify-center mb-5">
-                            <i data-lucide="gamepad-2" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Criação de Jogos Simples</h3>
-                            <span class="text-[10px] font-bold text-yellow-400 bg-yellow-500/15 border border-yellow-500/30 px-2 py-0.5 rounded uppercase">Engajamento</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Desenvolvimento de jogos rápidos e interativos para celular e computador: roleta da sorte, verdade ou desafio, quizzes interativos, joguinhos de esquenta e dinâmicas para casais ou marcas.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Roda direto no navegador (zero download obrigatório)</li>
-                            <li class="flex items-center gap-2">✓ Pode ser instalado no celular como aplicativo PWA</li>
-                            <li class="flex items-center gap-2">✓ Ideal para prender a atenção do público e viralizar</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20fazer%20um%20jogo%20simples%20ou%20din%C3%A2mica%20interativa%20sob%20medida." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-yellow-500/15 hover:bg-yellow-500/25 border border-yellow-500/30 text-yellow-400 hover:text-yellow-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Encomendar Jogo Simples</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 7: Checkout Pix & Monetização Automática -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center mb-5">
-                            <i data-lucide="credit-card" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Checkout Pix & Cobranças</h3>
-                            <span class="text-[10px] font-bold text-amber-400 bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 rounded uppercase">Vendas Rápidas</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Sistemas de pagamento transparente (Mercado Pago, Pix Copia e Cola) integrados ao seu site ou bot. Receba pagamentos e libere produtos, downloads ou canais VIP sem intervenção manual.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Baixa automática em 2 segundos após o Pix</li>
-                            <li class="flex items-center gap-2">✓ Envio automático de comprovante e link de acesso</li>
-                            <li class="flex items-center gap-2">✓ Painel de controle de vendas com PIN de segurança</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20integrar%20checkout%20Pix%20e%20vendas%20no%20autom%C3%A1tico%20no%20meu%20projeto." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-400 hover:text-amber-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Integrar Vendas no Automático</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Serviço 8: Identidade Visual & Stream Pack (Twitch/YouTube/Kick) -->
-                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border glow-card transition-all flex flex-col justify-between" style="border-color: rgba(0, 240, 255, 0.35);">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-400 flex items-center justify-center mb-5">
-                            <i data-lucide="monitor-play" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-white">Visual ID & Stream Pack</h3>
-                            <span class="text-[10px] font-bold text-cyan-400 bg-cyan-500/15 border border-cyan-500/30 px-2 py-0.5 rounded uppercase">Streamers</span>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Identidade visual gamer/creator profissional: logotipo estilizado, paleta de cores, telas de início/espera/fim animadas em 60fps (HTML/GSAP/OBS), molduras de câmera modulares e alertas de Pix.
-                        </p>
-                    </div>
-                    <div>
-                        <ul class="text-xs text-slate-400 space-y-2 border-t border-dark-border pt-4 mb-5">
-                            <li class="flex items-center gap-2">✓ Telas de transmissão em 1080p 60fps leves para OBS</li>
-                            <li class="flex items-center gap-2">✓ Overlays transparentes, moldura de webcam e alertas</li>
-                            <li class="flex items-center gap-2">✓ Guia oficial de marca, tipografia e carrossel de portfólio</li>
-                        </ul>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20fazer%20uma%20Identidade%20Visual%20e%20Stream%20Pack%20completo%20para%20o%20meu%20canal%20de%20live." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-400 hover:text-cyan-300 text-xs font-bold flex items-center justify-center gap-2 transition-all">
-                            <span>Quero Meu Stream Pack</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Nova Seção de Serviço: Criação de Estrutura de Achadinhos e Afiliados Shopee/Amazon -->
-    <section class="py-16 border-t border-dark-border bg-gradient-to-b from-[#0F1420] to-[#080B11]" id="afiliados">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6">
-            <div class="rounded-3xl border border-rose-500/30 bg-rose-950/20 p-6 sm:p-10 relative overflow-hidden shadow-2xl">
-                <!-- Efeito de luz decorativo -->
-                <div class="absolute -right-16 -top-16 w-64 h-64 bg-rose-500/20 rounded-full blur-3xl pointer-events-none"></div>
-
-                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center relative z-10">
-                    <div class="md:col-span-8">
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-400 text-xs font-bold uppercase tracking-wider mb-4">
-                            <span>🛍️ Serviço Comercial • Estrutura de Afiliados</span>
-                            <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span>
-                        </div>
-                        <h2 class="text-2xl sm:text-4xl font-heading font-extrabold text-white mb-3">
-                            Crio sua Estrutura de "Achadinhos" Shopee & Amazon para Lucrar com Comissões
-                        </h2>
-                        <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
-                            Quer faturar todo dia indicando produtos da Shopee, Amazon e Mercado Livre? Eu monto toda a sua estrutura pronta: <strong>grupo no WhatsApp e Telegram</strong>, <strong>página web profissional para divulgar seus links</strong> e <strong>bot de disparo automático</strong> para você não perder tempo postando manualmente.
-                        </p>
-                        <div class="flex flex-wrap gap-4 text-xs text-slate-300">
-                            <span class="flex items-center gap-1.5">✓ Grupo no WhatsApp e Telegram configurado</span>
-                            <span class="flex items-center gap-1.5">✓ Site/vitrine com seus links de afiliado</span>
-                            <span class="flex items-center gap-1.5">✓ Robô de automação para postar ofertas</span>
-                        </div>
-                    </div>
-
-                    <div class="md:col-span-4 flex flex-col gap-3">
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20que%20voc%C3%AA%20crie%20a%20minha%20estrutura%20de%20Achadinhos%20e%20Afiliados%20(Shopee%2FAmazon)%20para%20eu%20lucrar." target="_blank" rel="noopener" class="w-full py-4 px-6 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-sm flex items-center justify-center gap-2 shadow-xl shadow-emerald-500/20 transition-all hover:scale-105">
-                            <i data-lucide="message-circle" class="w-5 h-5"></i>
-                            <span>Encomendar Minha Estrutura</span>
-                        </a>
-                        <span class="text-[11px] text-center text-slate-400">Entrega rápida em até 48 horas · 100% no seu nome</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção Kairo: Projetos Selecionados (Trabalho que roda sozinho) -->
-    <section id="projetos-selecionados" class="py-20 border-t border-dark-border relative">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-                <div>
-                    <span class="text-xs font-mono tracking-widest text-indigo-400 uppercase">01 / PROJETOS SELECIONADOS</span>
-                    <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-white mt-2 tracking-tight uppercase">
-                        TRABALHO QUE RODA SOZINHO<span class="text-indigo-500">.</span>
-                    </h2>
-                </div>
-                <a href="#projetos" class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-wider text-slate-300 hover:text-white uppercase transition-colors">
-                    TODOS OS PROJETOS <span>→</span>
-                </a>
-            </div>
-
-            <!-- Barra de Filtros + Busca Instantânea (Estilo Kairo) -->
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-8 border-b border-dark-border">
-                <div class="flex flex-wrap items-center gap-2" id="kairo-filters">
-                    <button type="button" data-filter="all" class="kairo-tab active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 transition-all">Todos</button>
-                    <button type="button" data-filter="agentes" class="kairo-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white border border-transparent hover:border-dark-border transition-all">Agentes &amp; Bots</button>
-                    <button type="button" data-filter="saas" class="kairo-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white border border-transparent hover:border-dark-border transition-all">SaaS &amp; Web</button>
-                    <button type="button" data-filter="ecommerce" class="kairo-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white border border-transparent hover:border-dark-border transition-all">E-commerce</button>
-                </div>
-                <div class="relative w-full md:w-64">
-                    <input type="text" id="kairo-search" placeholder="Buscar nome ou categoria..." class="w-full bg-dark-card border border-dark-border focus:border-indigo-500/60 rounded-lg px-3.5 py-2 text-xs text-slate-200 placeholder-slate-500 outline-none transition-colors">
-                </div>
-            </div>
-
-            <!-- Grid de Cards Numerados Kairo -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5" id="kairo-grid">
-                <a href="https://bot.davirian.live" target="_blank" rel="noopener noreferrer" data-category="agentes" data-title="davi bot yt agentes ia cortes whisper" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
-                    <div>
-                        <div class="h-32 rounded-xl bg-gradient-to-br from-indigo-950/80 via-dark-base to-cyan-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
-                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">Agente Autônomo</span>
-                            <div class="text-xs font-mono text-slate-300">Cortes IA + Whisper + SEO Viral</div>
-                        </div>
-                    </div>
-                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
-                        <div class="flex items-baseline gap-3">
-                            <span class="text-2xl font-heading font-extrabold text-indigo-400">01</span>
-                            <div>
-                                <div class="text-sm font-heading font-bold text-white uppercase">DAVI BOT YT</div>
-                                <div class="text-[11px] font-mono text-slate-400 uppercase">AGENTES / 2026</div>
-                            </div>
-                        </div>
-                        <span class="text-slate-500 group-hover:text-indigo-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/davirian-dev/rian-bot-zap" target="_blank" rel="noopener noreferrer" data-category="agentes" data-title="rian bot zap whatsapp automacao pix" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
-                    <div>
-                        <div class="h-32 rounded-xl bg-gradient-to-br from-emerald-950/80 via-dark-base to-teal-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
-                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">WhatsApp 24/7</span>
-                            <div class="text-xs font-mono text-slate-300">Cobrança Pix + Gestão de Grupos</div>
-                        </div>
-                    </div>
-                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
-                        <div class="flex items-baseline gap-3">
-                            <span class="text-2xl font-heading font-extrabold text-emerald-400">02</span>
-                            <div>
-                                <div class="text-sm font-heading font-bold text-white uppercase">RIAN BOT ZAP</div>
-                                <div class="text-[11px] font-mono text-slate-400 uppercase">AUTOMAÇÃO / 2026</div>
-                            </div>
-                        </div>
-                        <span class="text-slate-500 group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
-                    </div>
-                </a>
-
-                <a href="https://loja.davirian.live" target="_blank" rel="noopener noreferrer" data-category="ecommerce" data-title="futstore brasil ecommerce loja camisas" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
-                    <div>
-                        <div class="h-32 rounded-xl bg-gradient-to-br from-amber-950/70 via-dark-base to-emerald-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
-                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">E-commerce</span>
-                            <div class="text-xs font-mono text-slate-300">Loja Oficial + Painel de Sócios</div>
-                        </div>
-                    </div>
-                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
-                        <div class="flex items-baseline gap-3">
-                            <span class="text-2xl font-heading font-extrabold text-amber-400">03</span>
-                            <div>
-                                <div class="text-sm font-heading font-bold text-white uppercase">FUTSTORE BRASIL</div>
-                                <div class="text-[11px] font-mono text-slate-400 uppercase">LOJA / 2026</div>
-                            </div>
-                        </div>
-                        <span class="text-slate-500 group-hover:text-amber-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
-                    </div>
-                </a>
-
-                <a href="https://bolanarede.davirian.live" target="_blank" rel="noopener noreferrer" data-category="saas" data-title="bola na rede saas simulador futebol" class="kairo-card profitize-spotlight group rounded-2xl bg-dark-card border border-dark-border p-5 flex flex-col justify-between hover:border-indigo-500/50">
-                    <div>
-                        <div class="h-32 rounded-xl bg-gradient-to-br from-cyan-950/80 via-dark-base to-indigo-950/60 border border-white/5 p-3.5 flex flex-col justify-between mb-4">
-                            <span class="self-start text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">App Web / SaaS</span>
-                            <div class="text-xs font-mono text-slate-300">Simulador Interativo em Tempo Real</div>
-                        </div>
-                    </div>
-                    <div class="flex items-end justify-between gap-2 pt-2 border-t border-white/5">
-                        <div class="flex items-baseline gap-3">
-                            <span class="text-2xl font-heading font-extrabold text-cyan-400">04</span>
-                            <div>
-                                <div class="text-sm font-heading font-bold text-white uppercase">BOLA NA REDE</div>
-                                <div class="text-[11px] font-mono text-slate-400 uppercase">SAAS / 2026</div>
-                            </div>
-                        </div>
-                        <span class="text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Nova Seção: Projetos Que Estão Por Vir (Em Desenvolvimento & Próximos Lançamentos) -->
-    <section class="py-20 border-t border-dark-border bg-dark-card/40" id="em-breve">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-xs font-bold tracking-widest text-amber-400 uppercase bg-amber-500/10 px-3.5 py-1 rounded-full border border-amber-500/20">Roadmap Oficial • O Futuro do Ecossistema</span>
-                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-white mt-3 mb-4">Projetos em desenvolvimento que você já pode encomendar</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Novos aplicativos, bots e ferramentas que estou construindo. Se algum desses projetos se encaixa no seu negócio ou audiência, fale comigo para encomendar sua versão exclusiva ou garantir acesso antecipado.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-                <!-- Projeto Futuro 1: App "Verdade ou Desafio" & Jogos de Esquenta -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-amber-400 bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Mobile App</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">App "Verdade ou Desafio" & Esquenta</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Aplicativo interativo para festas, resenhas e casais com níveis de intensidade (leve, picante, extremo), roleta digital da garrafa e desafios em tempo real.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Entretenimento, Criadores & Resenha</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Tenho%20interesse%20no%20app%20de%20Verdade%20ou%20Desafio%20%2F%20Jogos%20de%20Esquenta." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-400 hover:text-amber-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Encomendar ou Ter Acesso</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 2: Robô de Alerta de Camisas de Time (Afiliado / Telegram VIP) -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Bot Telegram</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Robô de Alerta de Camisas de Time</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Bot autônomo conectado à FutStore e canais de importação que notifica lançamentos, reposições de estoques e queimas de estoque com cupons automáticos.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Futebol & E-commerce Esportivo</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20um%20rob%C3%B4%20de%20alerta%20de%20camisas%20e%20lan%C3%A7amentos%20para%20o%20meu%20canal." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-400 hover:text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Quero esse Robô</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 3: Agência de Cortes IA para Podcasts e Streamers Pequenos -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-purple-400 bg-purple-500/15 border border-purple-500/30 px-2 py-0.5 rounded uppercase">Em Lançamento</span>
-                            <span class="text-xs text-slate-500 font-mono">Agência Davi Bot</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Agência de Cortes com IA para Streamers</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Serviço de esteira de conteúdo mensal com o Davi Bot: geramos 30 a 60 cortes legendados por mês para criadores da Twitch, Kick, YouTube e podcasts em ascensão.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Streamers, Gamers e Podcasters</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20contratar%20o%20pacote%20mensal%20da%20Ag%C3%AAncia%20de%20Cortes%20com%20IA%20para%20o%20meu%20canal." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 border border-purple-500/30 text-purple-400 hover:text-purple-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Contratar Pacote Mensal</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 4: Funil & Teasers para Criadores Adultos (+18 VIP) -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-rose-400 bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Bots & Páginas</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Funil & Teasers para Criadores Adultos (+18)</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Estrutura completa de vendas para modelos: site para hospedar links sem censura, bots de triagem no WhatsApp/Telegram, teasers com blur e venda de assinaturas no Pix.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Criadores Privacy, OnlyFans & VIP</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20uma%20estrutura%20de%20funil%20e%20teasers%20com%20bots%20para%20monetizar%20meu%20conte%C3%BAdo%20adulto." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-400 hover:text-rose-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Solicitar Estrutura +18</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 5: App de Posições Estilo iKamasutra (Inclusivo: Hétero, Bi, Trans, Gays, Ménage, Trisal) -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-pink-400 bg-pink-500/15 border border-pink-500/30 px-2 py-0.5 rounded uppercase">Em Desenvolvimento</span>
-                            <span class="text-xs text-slate-500 font-mono">App PWA Inclusivo</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">App Guia de Posições (Estilo iKamasutra)</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Guia completo de posições ilustradas com variações para casais heterossexuais, LGBTQIA+, trans, ménage (a três), suruba e troca de casais, com níveis de flexibilidade e intensidade.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Sexualidade Positiva, Bem-Estar & Casais</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Tenho%20interesse%20no%20app%20de%20posi%C3%A7%C3%B5es%20estilo%20iKamasutra%20inclusivo." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-pink-500/15 hover:bg-pink-500/25 border border-pink-500/30 text-pink-400 hover:text-pink-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Acompanhar Lançamento</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 6: App de Conexão e Rotina para Casais & Trisais (Hétero, Bi, LGBT) -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-indigo-400 bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 rounded uppercase">Em Desenvolvimento</span>
-                            <span class="text-xs text-slate-500 font-mono">App de Relacionamento</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">App de Relacionamento & Conexão</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Plataforma para casais e trisais (monogâmicos ou não): mensagens diárias de afeto, exercícios íntimos de Kegel guiados, sincronização de rotina e perguntas para aprofundar a cumplicidade.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Casais, Trisais & Saúde Emocional</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20saber%20mais%20sobre%20o%20App%20de%20Conex%C3%A3o%20para%20Casais%20e%20Trisais." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/30 text-indigo-400 hover:text-indigo-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Saber Mais</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 7: App Futebol & Freestyle -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-green-400 bg-green-500/15 border border-green-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">App Esportivo</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">App Fut & Freestyle Training</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Treinos diários de freestyle do zero aos combos avançados (Around The World), placar de desafios de embaixadinhas e ranking de atletas de rua e society.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Futebol de Rua, Freestyle & Society</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Gostaria%20de%20saber%20mais%20sobre%20o%20App%20de%20Futebol%20e%20Freestyle." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-green-500/15 hover:bg-green-500/25 border border-green-500/30 text-green-400 hover:text-green-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Saber Mais</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 8: Plataforma FutScore / Resenha & Palpites com Camisas de Várzea -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Web App & Uniformes</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">FutScore & Fardamentos de Várzea</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Simulador web de palpites da rodada com resenha e módulo comercial para orçamentos de uniformes completos e camisas personalizadas para times amadores e intercolegiais.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Peladas, Várzea & Intercolegial</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20fazer%20or%C3%A7amento%20de%20camisas%20personalizadas%20de%20v%C3%A1rzea%2Fintercolegial%20ou%20plataforma%20FutScore." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-400 hover:text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Pedir Fardamento / Orçamento</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 9: Plataforma de Torneios Rápidos (FIFA / eFootball / FPS) -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-cyan-400 bg-cyan-500/15 border border-cyan-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Mini App Gamer</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Plataforma de Torneios Rápidos</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Sistema de inscrição com chaveamento mata-mata automático para campeonatos de FIFA, eFootball e CS2 com taxa de inscrição via Pix e premiação automática ao campeão.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Esports, Comunidades & Gamers</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20uma%20plataforma%20de%20torneios%20r%C3%A1pidos%20para%20minha%20comunidade%20gamer." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-400 hover:text-cyan-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Encomendar Plataforma</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 10: Bot de Assinatura VIP no Telegram com Liberação Instantânea -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-blue-400 bg-blue-500/15 border border-blue-500/30 px-2 py-0.5 rounded uppercase">Em Lançamento</span>
-                            <span class="text-xs text-slate-500 font-mono">Telegram Engine</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Bot de Assinatura VIP no Telegram</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Bot que envia Pix Copia e Cola no privado, identifica a confirmação bancária em 2 segundos, gera link de convite único e remove o membro se a mensalidade vencer.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Canais VIP, Apostas, Finanças & Adulto</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20o%20Bot%20de%20Assinatura%20VIP%20no%20Telegram%20com%20libera%C3%A7%C3%A3o%20imediata%20p%C3%B3s-Pix." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-blue-500/15 hover:bg-blue-500/25 border border-blue-500/30 text-blue-400 hover:text-blue-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Quero esse Bot</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 11: Setup Gamer & Recomendações (Amazon & Shopee) -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-yellow-400 bg-yellow-500/15 border border-yellow-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Página Afiliados</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Página "Meu Setup Gamer & Afiliados"</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Página de alta conversão integrada ao bio link com fotos, benchmarks e links de afiliados para placas de vídeo (RX 6600), microfones, mouses e monitores.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Streamers, Tech Reviewers & Gamers</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20uma%20p%C3%A1gina%20de%20Setup%20e%20Recomenda%C3%A7%C3%B5es%20com%20links%20de%20afiliados." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-yellow-500/15 hover:bg-yellow-500/25 border border-yellow-500/30 text-yellow-400 hover:text-yellow-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Montar Minha Página de Setup</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projeto Futuro 12: Hub de Cursos & Apps de Dev / Gamer -->
-                <div class="p-6 rounded-3xl bg-dark-card border border-dark-border glow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold text-indigo-400 bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 rounded uppercase">Em Construção</span>
-                            <span class="text-xs text-slate-500 font-mono">Plataforma Dev</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Plataforma de Estudos Tech & Gaming</h3>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Ambiente educacional modular para novos desenvolvedores e criadores: tutoriais práticos de automação, scripts Python prontos e mentorias de otimização de lives.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-dark-border">
-                        <span class="text-xs text-slate-400 block mb-3">🎯 <strong>Nicho:</strong> Educação Tech, Programação & Carreira</span>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20uma%20plataforma%20de%20cursos%20ou%20estudos%20com%20membros%20e%20v%C3%ADdeos." target="_blank" rel="noopener" class="w-full py-2.5 px-4 rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/30 text-indigo-400 hover:text-indigo-300 text-xs font-bold flex items-center justify-center gap-1.5 transition-all">
-                            <span>Saber Mais</span>
-                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-    <section class="py-20 border-t border-dark-border" id="acao">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-500/20">Presença & Autoridade</span>
-                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-white mt-3 mb-4">Davi em Ação: Tecnologia, Estratégia e Mídia</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Muito além de linhas de código: visão de negócios, liderança de projetos e comunicação de alto nível.</p>
-            </div>
-
-            <!-- Grid de Mídia / Fotos e Vídeos em Destaque -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-                
-                <!-- Card 1: Executivo / CEO & Reuniões Estratégicas -->
-                <div class="group relative rounded-3xl overflow-hidden bg-dark-card border border-dark-border glow-card transition-all">
-                    <div class="aspect-[4/5] overflow-hidden">
-                        <img src="./assets/davi_dev_executive_ceo_blazer.webp" alt="Davi Rian - Estratégia e Gestão Tech" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-[#080B11]/30 to-transparent"></div>
-                    <div class="absolute bottom-4 left-4 right-4">
-                        <span class="text-[10px] font-bold text-amber-400 bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 rounded uppercase tracking-wider">Estratégia & Liderança</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Visão Executiva & Tomada de Decisão</h3>
-                        <p class="text-xs text-slate-300 mt-1">Planejamento arquitetural, negociações e alinhamento de metas de negócios.</p>
-                    </div>
-                </div>
-
-                <!-- Card 2: Vídeo 1 (Holographic AI & Timeline) -->
-                <div class="group relative rounded-3xl overflow-hidden bg-dark-card border border-dark-border glow-card transition-all">
-                    <div class="aspect-[4/5] overflow-hidden bg-black flex items-center justify-center">
-                        <video src="./assets/videos/teaser_holographic_timeline.mp4" poster="./assets/davi_dev_corporate_multimonitor.webp" autoplay loop muted playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
-                    </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-[#080B11]/20 to-transparent pointer-events-none"></div>
-                    <div class="absolute bottom-4 left-4 right-4 pointer-events-none">
-                        <span class="text-[10px] font-bold text-indigo-400 bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 rounded uppercase tracking-wider flex items-center gap-1.5 w-fit">
-                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
-                            Vídeo em Ação • Inteligência Artificial
-                        </span>
-                        <h3 class="text-lg font-bold text-white mt-1">Engenharia de IA & Pipelines</h3>
-                        <p class="text-xs text-slate-300 mt-1">Arquitetura de agentes, automação de dados e visão computacional aplicada.</p>
-                    </div>
-                </div>
-
-                <!-- Card 3: Vídeo 2 (Reunião Executiva & Negócios) -->
-                <div class="group relative rounded-3xl overflow-hidden bg-dark-card border border-dark-border glow-card transition-all">
-                    <div class="aspect-[4/5] overflow-hidden bg-black flex items-center justify-center">
-                        <video src="./assets/videos/davi_video_reuniao_executiva.mp4" autoplay loop muted playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
-                    </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-[#080B11]/20 to-transparent pointer-events-none"></div>
-                    <div class="absolute bottom-4 left-4 right-4 pointer-events-none">
-                        <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded uppercase tracking-wider flex items-center gap-1.5 w-fit">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                            Vídeo em Ação • Reunião
-                        </span>
-                        <h3 class="text-lg font-bold text-white mt-1">Apresentação de Projetos & Clientes</h3>
-                        <p class="text-xs text-slate-300 mt-1">Postura profissional para defender escopo, prazos e entregáveis reais.</p>
-                    </div>
-                </div>
-
-                <!-- Card 4: Edição Noturna & Deep Work (Vídeo) -->
-                <div class="group relative rounded-3xl overflow-hidden bg-dark-card border border-dark-border glow-card transition-all">
-                    <div class="aspect-[4/5] overflow-hidden bg-black flex items-center justify-center">
-                        <video src="./assets/videos/davi_dev_timeline_editing.mp4" poster="./assets/davi_dev_night_editor_coffee.webp" autoplay loop muted playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
-                    </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-[#080B11]/30 to-transparent pointer-events-none"></div>
-                    <div class="absolute bottom-4 left-4 right-4 pointer-events-none">
-                        <span class="text-[10px] font-bold text-cyan-400 bg-cyan-500/15 border border-cyan-500/30 px-2 py-0.5 rounded uppercase tracking-wider flex items-center gap-1.5 w-fit">
-                            <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
-                            Vídeo em Ação • Timeline
-                        </span>
-                        <h3 class="text-lg font-bold text-white mt-1">Pós-Produção & Pipelines de Mídia</h3>
-                        <p class="text-xs text-slate-300 mt-1">Domínio de ferramentas de timeline, áudio profissional e motion graphics.</p>
-                    </div>
-                </div>
-
-                <!-- Card 5: Coding no Workstation (Vídeo Otimizado) -->
-                <div class="group relative rounded-3xl overflow-hidden bg-dark-card border border-dark-border glow-card transition-all">
-                    <div class="aspect-[4/5] overflow-hidden bg-black flex items-center justify-center">
-                        <video src="./assets/videos/teaser_dev_typing.mp4" poster="./assets/davi_dev_macbook_night_window.webp" autoplay loop muted playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
-                    </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-[#080B11]/30 to-transparent pointer-events-none"></div>
-                    <div class="absolute bottom-4 left-4 right-4 pointer-events-none">
-                        <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded uppercase tracking-wider flex items-center gap-1.5 w-fit">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                            Vídeo em Ação • Código
-                        </span>
-                        <h3 class="text-lg font-bold text-white mt-1">Arquitetura Web Moderna</h3>
-                        <p class="text-xs text-slate-300 mt-1">Desenvolvimento focado em estabilidade, APIs rápidas e alta escalabilidade.</p>
-                    </div>
-                </div>
-
-                <!-- Card 6: Gamer & Setup Futurista -->
-                <div class="group relative rounded-3xl overflow-hidden bg-dark-card border border-dark-border glow-card transition-all">
-                    <div class="aspect-[4/5] overflow-hidden">
-                        <img src="./assets/davi_dev_gamer_chair_streetwear.webp" alt="Davi Rian - Cultura Gamer e Alta Performance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B11] via-[#080B11]/30 to-transparent"></div>
-                    <div class="absolute bottom-4 left-4 right-4">
-                        <span class="text-[10px] font-bold text-cyan-400 bg-cyan-500/15 border border-cyan-500/30 px-2 py-0.5 rounded uppercase tracking-wider">Alta Performance</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Cultura Tech & Comunidade Gamer</h3>
-                        <p class="text-xs text-slate-300 mt-1">Conexão genuína com o público gamer de Salvador, esports e entretenimento.</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção de Cases Reais & Exemplos Práticos por Nicho -->
-    <section class="py-20 border-t border-dark-border bg-dark-card/30" id="cases">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="text-xs font-bold tracking-widest text-emerald-400 uppercase bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">Exemplos Reais para se Inspirar</span>
-                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-white mt-3 mb-4">Projetos que já fiz e você pode pedir igual</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Veja abaixo os modelos em funcionamento. Se você gostou de qualquer um deles, eu monto um sob medida para o seu nicho hoje mesmo!</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Exemplo 1: FutStore Brasil (E-commerce & Lojas) -->
-                <div class="rounded-3xl bg-dark-card border border-dark-border overflow-hidden glow-card transition-all flex flex-col justify-between">
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-bold">Lojas & E-commerce</span>
-                            <span class="text-xs text-slate-400 font-mono">Online</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">FutStore Brasil</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                            Loja virtual completa de mantos esportivos com cálculo automático de frete por CEP, catálogo por times, checkout transparente e painel de pedidos protegido por PIN.
-                        </p>
-                        <div class="p-3 rounded-xl bg-[#06080D] border border-dark-border text-xs text-slate-400 mb-4">
-                            💡 <strong>Ideal para:</strong> Roupas, calçados, delivery local, revenda e catálogos de produtos no WhatsApp.
-                        </div>
-                    </div>
-                    <div class="p-4 bg-[#06080D]/60 border-t border-dark-border flex items-center justify-between">
-                        <a href="https://futstore-brasil.vercel.app" target="_blank" rel="noopener" class="text-xs text-slate-400 hover:text-white flex items-center gap-1">
-                            <span>Ver Loja Ao Vivo</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Gostei%20do%20modelo%20da%20FutStore%20e%20quero%20um%20site%2Fcat%C3%A1logo%20de%20produtos%20igual%20para%20mim." target="_blank" rel="noopener" class="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1">
-                            <span>Quero um Igual</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Exemplo 2: Casalzaum VIP (+18 & Área de Membros) -->
-                <div class="rounded-3xl bg-dark-card border border-dark-border overflow-hidden glow-card transition-all flex flex-col justify-between">
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full bg-pink-500/20 text-pink-400 border border-pink-500/30 text-xs font-bold">Nicho +18 & Criadores VIP</span>
-                            <span class="text-xs text-slate-400 font-mono">Alta Conversão</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Casalzaum VIP & Club</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                            Página de vendas atraente e discreta com prévias de conteúdo, termo de consentimento +18, checkout Pix automático de alta conversão e liberação instantânea de canais.
-                        </p>
-                        <div class="p-3 rounded-xl bg-[#06080D] border border-dark-border text-xs text-slate-400 mb-4">
-                            💡 <strong>Ideal para:</strong> Modelos, criadores Privacy/OnlyFans, canais VIP no Telegram e conteúdo exclusivo.
-                        </div>
-                    </div>
-                    <div class="p-4 bg-[#06080D]/60 border-t border-dark-border flex items-center justify-between">
-                        <a href="https://casalzaumofcvip.vercel.app" target="_blank" rel="noopener" class="text-xs text-slate-400 hover:text-white flex items-center gap-1">
-                            <span>Ver Página Demo</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20uma%20p%C3%A1gina%20de%20vendas%20VIP%20%2B18%20com%20Pix%20autom%C3%A1tico%20igual%20a%20do%20Casalzaum." target="_blank" rel="noopener" class="text-xs font-bold text-pink-400 hover:text-pink-300 flex items-center gap-1">
-                            <span>Quero um Igual</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Exemplo 3: KamaClub PWA (Aplicativos Interativos & Jogos) -->
-                <div class="rounded-3xl bg-dark-card border border-dark-border overflow-hidden glow-card transition-all flex flex-col justify-between">
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full bg-rose-500/20 text-rose-400 border border-rose-500/30 text-xs font-bold">App PWA / Jogos</span>
-                            <span class="text-xs text-slate-400 font-mono">Instalável</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">KamaClub Casalzaum App</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                            Aplicativo web completo de dinâmicas, roleta da garrafa, desafios de casal e guia interativo. Roda direto pelo navegador do celular e pode ser instalado sem precisar baixar de lojas.
-                        </p>
-                        <div class="p-3 rounded-xl bg-[#06080D] border border-dark-border text-xs text-slate-400 mb-4">
-                            💡 <strong>Ideal para:</strong> Guias digitais, jogos interativos, infoprodutores e aplicativos por assinatura.
-                        </div>
-                    </div>
-                    <div class="p-4 bg-[#06080D]/60 border-t border-dark-border flex items-center justify-between">
-                        <a href="https://kamaclub-casalzaum.vercel.app" target="_blank" rel="noopener" class="text-xs text-slate-400 hover:text-white flex items-center gap-1">
-                            <span>Testar Aplicativo</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20um%20aplicativo%20PWA%20instal%C3%A1vel%20no%20celular%20com%20jogos%20ou%20conte%C3%BAdo%20interativo." target="_blank" rel="noopener" class="text-xs font-bold text-rose-400 hover:text-rose-300 flex items-center gap-1">
-                            <span>Quero um Igual</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Exemplo 4: Davi Bot SaaS (Edição de Vídeo com IA) -->
-                <div class="rounded-3xl bg-dark-card border border-dark-border overflow-hidden glow-card transition-all flex flex-col justify-between">
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full bg-purple-500/20 text-purple-400 border border-purple-500/30 text-xs font-bold">Edição de Vídeo & IA</span>
-                            <span class="text-xs text-slate-400 font-mono">Micro-SaaS</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Davi Bot SaaS de Cortes</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                            Plataforma inteligente que pega vídeos compridos (podcasts, aulas, cultos) e corta automaticamente em vídeos verticais para Reels, TikTok e Shorts com legendas sincronizadas.
-                        </p>
-                        <div class="p-3 rounded-xl bg-[#06080D] border border-dark-border text-xs text-slate-400 mb-4">
-                            💡 <strong>Ideal para:</strong> Podcasters, igrejas, canais do YouTube e criadores que precisam postar todo dia.
-                        </div>
-                    </div>
-                    <div class="p-4 bg-[#06080D]/60 border-t border-dark-border flex items-center justify-between">
-                        <a href="https://davi-bot-site.vercel.app" target="_blank" rel="noopener" class="text-xs text-slate-400 hover:text-white flex items-center gap-1">
-                            <span>Ver Site Oficial</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20contratar%20o%20servi%C3%A7o%20de%20edi%C3%A7%C3%A3o%20e%20cortes%20virais%20com%20IA%20do%20Davi%20Bot." target="_blank" rel="noopener" class="text-xs font-bold text-purple-400 hover:text-purple-300 flex items-center gap-1">
-                            <span>Quero um Igual</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Exemplo 5: Takeshi Bot (Bot de WhatsApp para Grupos e Vendas) -->
-                <div class="rounded-3xl bg-dark-card border border-dark-border overflow-hidden glow-card transition-all flex flex-col justify-between">
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-bold">Automação WhatsApp</span>
-                            <span class="text-xs text-slate-400 font-mono">Ativo 24/7</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Takeshi Bot WhatsApp</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                            Robô que cuida dos seus grupos de WhatsApp sem você precisar encostar no celular. Dá boas-vindas, apaga links de concorrentes, responde dúvidas frequentes e envia chave Pix.
-                        </p>
-                        <div class="p-3 rounded-xl bg-[#06080D] border border-dark-border text-xs text-slate-400 mb-4">
-                            💡 <strong>Ideal para:</strong> Comunidades, grupos de clientes, rifas, delivery e atendimento comercial.
-                        </div>
-                    </div>
-                    <div class="p-4 bg-[#06080D]/60 border-t border-dark-border flex items-center justify-between">
-                        <a href="https://github.com/davirian-dev/takeshi-bot" target="_blank" rel="noopener" class="text-xs text-slate-400 hover:text-white flex items-center gap-1">
-                            <span>Ver Detalhes do Bot</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Quero%20um%20bot%20para%20cuidar%20dos%20meus%20grupos%20ou%20atendimento%20no%20WhatsApp%20igual%20ao%20Takeshi%20Bot." target="_blank" rel="noopener" class="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1">
-                            <span>Quero um Igual</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Exemplo 6: Hub de Links e Portal da Comunidade (Gamer & Futebol) -->
-                <div class="rounded-3xl bg-dark-card border border-dark-border overflow-hidden glow-card transition-all flex flex-col justify-between">
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/30 text-xs font-bold">Portal & Bio Links</span>
-                            <span class="text-xs text-slate-400 font-mono">20 Subgrupos</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Portal da Comunidade & Bio</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
-                            Hub central com carregamento em milissegundos que reúne redes sociais, lives da Twitch, canais do YouTube e 20 subgrupos segmentados com busca inteligente.
-                        </p>
-                        <div class="p-3 rounded-xl bg-[#06080D] border border-dark-border text-xs text-slate-400 mb-4">
-                            💡 <strong>Ideal para:</strong> Streamers, atletas, influenciadores, profissionais liberais e escritórios.
-                        </div>
-                    </div>
-                    <div class="p-4 bg-[#06080D]/60 border-t border-dark-border flex items-center justify-between">
-                        <a href="https://comunidade-davirian-fut-e-gamer.vercel.app/" target="_blank" rel="noopener" class="text-xs text-slate-400 hover:text-white flex items-center gap-1">
-                            <span>Acessar Portal</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                        <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Gostei%20do%20Portal%20da%20Comunidade%20e%20quero%20um%20hub%20de%20links%20completo%20para%20as%20minhas%20redes." target="_blank" rel="noopener" class="text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
-                            <span>Quero um Igual</span>
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção de Tecnologias / Stack -->
-    <section class="py-16 border-t border-dark-border" id="stack">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
-            <span class="text-xs font-bold tracking-widest text-slate-400 uppercase">Tecnologias Dominadas</span>
-            <h3 class="text-2xl font-bold text-white mt-2 mb-10">Ferramentas de ponta para resultados duradouros</h3>
-
-            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">⚡</span>
-                    <span class="text-xs font-bold text-slate-200">JavaScript / TS</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">⚛️</span>
-                    <span class="text-xs font-bold text-slate-200">React & Next.js</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🟢</span>
-                    <span class="text-xs font-bold text-slate-200">Node.js</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🐍</span>
-                    <span class="text-xs font-bold text-slate-200">Python / FastAPI</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🎨</span>
-                    <span class="text-xs font-bold text-slate-200">Tailwind CSS</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🤖</span>
-                    <span class="text-xs font-bold text-slate-200">Baileys WPP</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">▲</span>
-                    <span class="text-xs font-bold text-slate-200">Vercel Cloud</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🔥</span>
-                    <span class="text-xs font-bold text-slate-200">Firebase</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🐧</span>
-                    <span class="text-xs font-bold text-slate-200">Linux & VPS</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">💳</span>
-                    <span class="text-xs font-bold text-slate-200">Pix & Mercado Pago</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🎙️</span>
-                    <span class="text-xs font-bold text-slate-200">Whisper AI</span>
-                </div>
-                <div class="p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 transition-colors flex flex-col items-center gap-2">
-                    <span class="text-2xl">🐙</span>
-                    <span class="text-xs font-bold text-slate-200">Git & GitHub</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Simulador / Calculadora de Orçamento Interativa -->
-    <section class="py-20 border-t border-dark-border bg-dark-card/20" id="calculadora">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6">
-            <div class="rounded-3xl bg-gradient-to-b from-dark-card to-[#06080D] border border-dark-border p-6 sm:p-10 shadow-2xl">
-                <div class="text-center max-w-xl mx-auto mb-8">
-                    <span class="text-xs font-bold tracking-widest text-indigo-400 uppercase bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Simulador de Projeto</span>
-                    <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white mt-3">Quanto custa o seu projeto?</h3>
-                    <p class="text-xs sm:text-sm text-slate-400 mt-2">Selecione os módulos que você precisa e veja uma estimativa na hora para conversarmos:</p>
-                </div>
-
-                <div class="space-y-3.5 mb-8">
-                    <label class="flex items-center justify-between p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 cursor-pointer transition-all">
-                        <div class="flex items-center gap-3">
-                            <input type="checkbox" id="mod-lp" checked onchange="calcBudget()" class="w-4 h-4 rounded text-indigo-600 focus:ring-0 bg-slate-900 border-slate-700">
-                            <div>
-                                <div class="text-sm font-bold text-white">Link de Bio Profissional / Site Express</div>
-                                <div class="text-xs text-slate-400">Página rápida com todas as suas redes, produtos e botões para celular</div>
-                            </div>
-                        </div>
-                        <span class="text-xs font-mono font-bold text-emerald-400">+ R$ 97</span>
-                    </label>
-
-                    <label class="flex items-center justify-between p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 cursor-pointer transition-all">
-                        <div class="flex items-center gap-3">
-                            <input type="checkbox" id="mod-bot" checked onchange="calcBudget()" class="w-4 h-4 rounded text-indigo-600 focus:ring-0 bg-slate-900 border-slate-700">
-                            <div>
-                                <div class="text-sm font-bold text-white">Bot WhatsApp/Telegram (Vendas & Grupos)</div>
-                                <div class="text-xs text-slate-400">Atendimento 1x1, moderação de grupos ou funil 100% no automático</div>
-                            </div>
-                        </div>
-                        <span class="text-xs font-mono font-bold text-emerald-400">+ R$ 197</span>
-                    </label>
-
-                    <label class="flex items-center justify-between p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 cursor-pointer transition-all">
-                        <div class="flex items-center gap-3">
-                            <input type="checkbox" id="mod-checkout" onchange="calcBudget()" class="w-4 h-4 rounded text-indigo-600 focus:ring-0 bg-slate-900 border-slate-700">
-                            <div>
-                                <div class="text-sm font-bold text-white">Checkout Pix / Venda Automática 24/7</div>
-                                <div class="text-xs text-slate-400">Cobrança Pix instantânea com liberação imediata pós-pagamento</div>
-                            </div>
-                        </div>
-                        <span class="text-xs font-mono font-bold text-emerald-400">+ R$ 147</span>
-                    </label>
-
-                    <label class="flex items-center justify-between p-4 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/40 cursor-pointer transition-all">
-                        <div class="flex items-center gap-3">
-                            <input type="checkbox" id="mod-painel" onchange="calcBudget()" class="w-4 h-4 rounded text-indigo-600 focus:ring-0 bg-slate-900 border-slate-700">
-                            <div>
-                                <div class="text-sm font-bold text-white">Pacote de Edição de Vídeos (Cortes Virais)</div>
-                                <div class="text-xs text-slate-400">Shorts/Reels com legendas dinâmicas via IA e ganchos de alta retenção</div>
-                            </div>
-                        </div>
-                        <span class="text-xs font-mono font-bold text-emerald-400">+ R$ 150</span>
-                    </label>
-                </div>
-
-                <!-- Resumo e Envio para WhatsApp -->
-                <div class="p-6 rounded-2xl bg-indigo-950/40 border border-indigo-500/30 flex flex-col sm:flex-row items-center justify-between gap-6">
-                    <div>
-                        <div class="text-xs text-indigo-300 font-semibold uppercase tracking-wider">Investimento Promocional</div>
-                        <div class="text-3xl font-extrabold text-white font-heading mt-1" id="total-orcamento">R$ 294,00</div>
-                        <div class="text-[11px] text-emerald-400 font-medium mt-1">Preço de entrada acessível para começar hoje no Pix ou cartão.</div>
-                    </div>
-                    <button onclick="enviarOrcamento()" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 transition-all hover:scale-105">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i>
-                        <span>Garantir Vaga no WhatsApp</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção Sobre Mim -->
-    <section class="py-20 border-t border-dark-border" id="sobre">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-                <div class="md:col-span-5 flex justify-center">
-                    <img src="./assets/davi_dev_executive_ceo_blazer.webp" alt="Davi Rian" class="w-64 h-80 rounded-3xl object-cover object-top border-2 border-dark-border shadow-2xl">
-                </div>
-                <div class="md:col-span-7">
-                    <span class="text-xs font-bold tracking-widest text-indigo-400 uppercase">Sobre o Profissional</span>
-                    <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white mt-1 mb-4">Quem está por trás do código?</h3>
-                    <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                        Sou <strong>Davi Rian</strong>, natural de Salvador/BA. Atuo no desenvolvimento de soluções de software completas, unindo tecnologia de ponta, visão prática de negócios e automação comercial.
-                    </p>
-                    <p class="text-sm text-slate-300 leading-relaxed mb-6">
-                        Ao contrário de desenvolvedores que focam apenas na parte técnica, meu compromisso principal é com o <strong>resultado final do seu negócio</strong>: velocidade de carregamento, facilidade para o seu cliente final e sistemas que rodam no piloto automático sem te dar dor de cabeça.
-                    </p>
-                    <div class="flex flex-wrap items-center gap-4 text-xs text-slate-400 font-mono">
-                        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-indigo-400"></i> Salvador, Bahia</span>
-                        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Atendimento Nacional</span>
-                        <span class="flex items-center gap-1.5"><i data-lucide="shield" class="w-4 h-4 text-cyan-400"></i> Código Próprio & Seguro</span>
-                    </div>
-
-                    <!-- Redes Sociais e Perfis Oficiais -->
-                    <div class="mt-8 pt-6 border-t border-dark-border">
-                        <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase block mb-4">Presença Digital & Canais Oficiais</span>
-                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-                            <a href="https://github.com/davirian-dev" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <svg class="w-4 h-4 fill-current inline-block" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                                <span class="font-medium">GitHub</span>
-                            </a>
-                            <a href="https://www.linkedin.com/in/davirian/" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <svg class="w-4 h-4 fill-current inline-block text-blue-400" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                                <span class="font-medium">LinkedIn</span>
-                            </a>
-                            <a href="https://www.instagram.com/daviriann" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <svg class="w-4 h-4 fill-current inline-block text-pink-400" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                                <span class="font-medium">Instagram</span>
-                            </a>
-                            <a href="https://www.youtube.com/@daviriannn?sub_confirmation=1" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200" title="Inscrever-se no Canal">
-                                <svg class="w-4 h-4 fill-current inline-block text-red-500" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                                <span class="font-medium">YouTube</span>
-                            </a>
-                            <a href="https://www.tiktok.com/@daviriann" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <svg class="w-4 h-4 fill-cyan-400" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 3 15.68 6.34 6.34 0 0 0 9.34 22a6.34 6.34 0 0 0 6.33-6.32V8.92a8.28 8.28 0 0 0 4.84 1.54V7.02a4.87 4.87 0 0 1-.92-.33Z"/></svg>
-                                <span class="font-medium">TikTok</span>
-                            </a>
-                            <a href="https://x.com/DaviRiann" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <svg class="w-4 h-4 fill-current inline-block text-sky-400" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                                <span class="font-medium">X (Twitter)</span>
-                            </a>
-                            <a href="https://www.kwai.com/@daviriannnn" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <i data-lucide="video" class="w-4 h-4 text-amber-400"></i>
-                                <span class="font-medium">Kwai</span>
-                            </a>
-                            <a href="https://open.spotify.com/user/31lktxgjusaqtulieglfgxjsajq4" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <i data-lucide="music" class="w-4 h-4 text-emerald-400"></i>
-                                <span class="font-medium">Spotify</span>
-                            </a>
-                            <a href="https://www.facebook.com/davi.rian.641954/" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-dark-card border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover flex items-center gap-2.5 transition-all text-xs text-slate-200">
-                                <svg class="w-4 h-4 fill-current inline-block text-indigo-400" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                                <span class="font-medium">Facebook</span>
-                            </a>
-                            <a href="https://comunidade-davirian-fut-e-gamer.vercel.app/" target="_blank" rel="noopener" class="p-2.5 rounded-xl bg-gradient-to-r from-cyan-950/40 to-emerald-950/40 border border-cyan-500/30 hover:border-cyan-400 flex items-center gap-2.5 transition-all text-xs text-cyan-300 sm:col-span-2">
-                                <i data-lucide="globe" class="w-4 h-4 text-cyan-400"></i>
-                                <span class="font-bold">Portal da Comunidade Oficial (Gamer & Futebol)</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="mt-auto py-10 border-t border-dark-border bg-[#05070A] text-slate-500 text-xs text-center">
-        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div>
-                © 2026 <strong>Davi Rian</strong> · Todos os direitos reservados.
-            </div>
-            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-slate-400">
-                <a href="https://github.com/davirian-dev" target="_blank" rel="noopener" class="hover:text-white flex items-center gap-1 transition-colors" title="GitHub">
-                    <svg class="w-4 h-4 fill-current inline-block" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/davirian/" target="_blank" rel="noopener" class="hover:text-white flex items-center gap-1 transition-colors" title="LinkedIn">
-                    <svg class="w-4 h-4 fill-current inline-block text-blue-400" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg> LinkedIn
-                </a>
-                <a href="https://www.instagram.com/daviriann" target="_blank" rel="noopener" class="hover:text-white flex items-center gap-1 transition-colors" title="Instagram">
-                    <svg class="w-4 h-4 fill-current inline-block text-pink-400" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg> Instagram
-                </a>
-                <a href="https://www.youtube.com/@daviriannn?sub_confirmation=1" target="_blank" rel="noopener" class="hover:text-white flex items-center gap-1 transition-colors" title="Inscrever-se no YouTube">
-                    <svg class="w-4 h-4 fill-current inline-block text-red-500" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube
-                </a>
-                <a href="https://x.com/DaviRiann" target="_blank" rel="noopener" class="hover:text-white flex items-center gap-1 transition-colors" title="X (Twitter)">
-                    <svg class="w-4 h-4 fill-current inline-block text-sky-400" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> X
-                </a>
-                <a href="https://comunidade-davirian-fut-e-gamer.vercel.app/" target="_blank" rel="noopener" class="hover:text-cyan-400 flex items-center gap-1 transition-colors" title="Comunidade Oficial">
-                    <i data-lucide="globe" class="w-4 h-4 text-cyan-400"></i> Comunidade
-                </a>
-                <a href="https://wa.me/557196815876" target="_blank" rel="noopener" class="hover:text-emerald-400 flex items-center gap-1 transition-colors" title="WhatsApp">
-                    <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
-                </a>
-            </div>
-        </div>
-    
-    <div style="text-align: center; margin-top: 50px; padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #a1a1aa;">
-      <p style="margin-bottom: 8px;">© 2026 Davirian Dev. Todos os direitos reservados.</p>
-      <div style="display: flex; gap: 16px; justify-content: center;">
-        <a href="/privacidade.html" style="color: #3b82f6; text-decoration: none;">Política de Privacidade</a>
-        <a href="/termos.html" style="color: #3b82f6; text-decoration: none;">Termos de Uso</a>
-      </div>
+<body>
+
+<nav><div class="nav-in glass">
+  <a class="logo" href="#">DAVI<b>.</b>RIAN</a>
+  <div class="nav-links">
+    <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#orcamento">Orçamento</a><a href="#sobre">Sobre</a>
+  </div>
+  <a class="btn small" href="https://wa.me/557196815876?text=Fala%20Davi!%20Quero%20conversar%20sobre%20um%20projeto%20de%20tecnologia." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></nav>
+
+<header class="hero wrap">
+  <div>
+    <span class="badge"><i></i> Disponível para novos projetos</span>
+    <h1>Davi<span class="out">Rian</span><span class="grn">Dev</span></h1>
+    <p class="hero-sub">Sites, bots de WhatsApp e vendas no automático.</p>
+    <p class="hero-p">Sou de Salvador/BA, estudante de ADS na UNIASSELVI e construo produto que roda de verdade: loja vendendo, bot atendendo 24/7 e comunidade crescendo. Sem promessa bonita — link no ar pra tu testar.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Acessei%20seu%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20projeto." target="_blank" rel="noopener">Pedir orçamento →</a>
+      <a class="btn ghost" href="#projetos">Ver projetos no ar</a>
     </div>
+    <div class="nums">
+      <div class="num glass"><b>+5</b><span>projetos ativos</span></div>
+      <div class="num glass"><b>368</b><span>comandos no bot universal</span></div>
+      <div class="num glass"><b>24/7</b><span>bots automatizados</span></div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="https://tech.davirian.live/assets/davi_dev_corporate_multimonitor.webp" alt="Davi Rian trabalhando com vários monitores">
+    <span class="sticker s1">🎓 ADS · UNIASSELVI</span>
+    <span class="sticker s2">Salvador/BA 📍</span>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>
+  <b>Sites</b> ✦ Bots WhatsApp ✦ <b>Checkout Pix</b> ✦ Landing Pages ✦ <b>Edição com IA</b> ✦ Link de Bio ✦ <b>Automações</b> ✦ Stream Pack ✦&nbsp;
+  <b>Sites</b> ✦ Bots WhatsApp ✦ <b>Checkout Pix</b> ✦ Landing Pages ✦ <b>Edição com IA</b> ✦ Link de Bio ✦ <b>Automações</b> ✦ Stream Pack ✦&nbsp;
+</div></div>
+
+<section id="projetos" class="wrap">
+  <span class="kicker">01 / Projetos selecionados</span>
+  <h2>Trabalho que roda sozinho</h2>
+  <p class="lead">Cada card é um produto meu no ar agora. Rola a página que eles empilham — e clica pra abrir e testar tu mesmo.</p>
+
+  <div class="stack">
+    <article class="pcard" style="--c1:#14532d;--c2:#0a2e1c">
+      <span class="tag">E-commerce · No ar</span>
+      <h3>FutStore Brasil</h3>
+      <p>Loja virtual completa de mantos esportivos: catálogo por times, cálculo de frete por CEP, checkout transparente e painel de pedidos protegido por PIN.</p>
+      <div class="meta"><span>Loja completa</span><span>Frete por CEP</span><span>Painel de pedidos</span></div>
+      <div class="foot"><span class="url">loja.davirian.live</span><a class="go" href="https://loja.davirian.live/" target="_blank" rel="noopener">Abrir loja →</a></div>
+    </article>
+
+    <article class="pcard" style="--c1:#1e3a8a;--c2:#0b1e4b">
+      <span class="tag">Bot universal · 368 comandos</span>
+      <h3>Davi Bot</h3>
+      <p>Bot de WhatsApp universal com 368 comandos — gamer, futebol, dinheiro, dev e muito mais. Modera grupos, atende no 1x1 e vende no automático com Pix, 24/7 num servidor próprio.</p>
+      <div class="meta"><span>Node.js + Baileys</span><span>VPS 24/7</span><span>Venda com Pix</span></div>
+      <div class="foot"><span class="url">bot.davirian.live</span><a class="go" href="https://bot.davirian.live/" target="_blank" rel="noopener">Ver o bot →</a></div>
+    </article>
+
+    <article class="pcard" style="--c1:#7c2d12;--c2:#431407">
+      <span class="tag">Game web · Simulador</span>
+      <h3>Bola na Rede: Carreira</h3>
+      <p>Simulador de futebol no navegador com modo jogador e modo treinador, duelos online e ranking. Roda direto no celular, sem baixar nada.</p>
+      <div class="meta"><span>Modo jogador</span><span>Modo treinador</span><span>Duelos online</span></div>
+      <div class="foot"><span class="url">bolanarede.davirian.live</span><a class="go" href="https://bolanarede.davirian.live/" target="_blank" rel="noopener">Jogar →</a></div>
+    </article>
+
+    <article class="pcard" style="--c1:#4c1d95;--c2:#2e1065">
+      <span class="tag">Comunidade · 200+ membros</span>
+      <h3>Comunidade FutGamer</h3>
+      <p>Portal da comunidade gamer e de futebol de Salvador: 20 salas de WhatsApp — X1, Free Fire, peladas, freestyle, setup e tech — com visual novo e entrada em um toque.</p>
+      <div class="meta"><span>20 salas</span><span>Gamer + futebol</span><span>Salvador/BA</span></div>
+      <div class="foot"><span class="url">davirian.live</span><a class="go" href="https://davirian.live/" target="_blank" rel="noopener">Entrar →</a></div>
+    </article>
+
+    <article class="pcard" style="--c1:#9d174d;--c2:#500724">
+      <span class="tag">App web · Família</span>
+      <h3>Família em Foco</h3>
+      <p>Aplicativo web pra organizar a rotina e o crescimento da família, direto do navegador do celular, sem instalar nada.</p>
+      <div class="meta"><span>App web</span><span>Mobile-first</span><span>Sem download</span></div>
+      <div class="foot"><span class="url">familia.davirian.live</span><a class="go" href="https://familia.davirian.live/" target="_blank" rel="noopener">Abrir app →</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="servicos" class="wrap">
+  <span class="kicker">02 / Serviços</span>
+  <h2>O que eu construo pra ti</h2>
+  <p class="lead">Criadores, lojas, profissionais liberais, comunidades gamer e de futebol — se o teu negócio vive no celular do cliente, eu monto a estrutura.</p>
+
+  <div class="bento">
+    <div class="bcell glass wide">
+      <div class="ico">🤖</div><h3>Bots WhatsApp &amp; Telegram</h3>
+      <p>O mais pedido. Gerenciamento automático de grupos e automação de vendas completa: triagem inteligente no 1x1 ou funil 100% no automático com Pix imediato.</p>
+      <ul><li>Vendas com QR Code Pix instantâneo</li><li>Boas-vindas, anti-spam e moderação</li><li>Atendimento 24/7 sem celular ligado</li></ul>
+      <div class="from">a partir de R$ 197</div>
+    </div>
+    <div class="bcell glass">
+      <div class="ico">🌐</div><h3>Sites &amp; Landing Pages</h3>
+      <p>Site institucional, landing de produto ou página de vendas sob medida, rápida no celular e feita pra converter.</p>
+      <ul><li>Entrega em até 48 horas</li><li>Botões de WhatsApp prontos</li><li>SEO e PageSpeed cuidados</li></ul>
+    </div>
+    <div class="bcell glass">
+      <div class="ico">🔗</div><h3>Link de Bio Profissional</h3>
+      <p>Tua central de redes, produtos e contatos num link ultra-rápido com domínio próprio.</p>
+      <ul><li>Layout elegante pro celular</li><li>Botões animados</li><li>WhatsApp, Telegram e YouTube</li></ul>
+      <div class="from">a partir de R$ 97</div>
+    </div>
+    <div class="bcell glass">
+      <div class="ico">💳</div><h3>Checkout Pix &amp; Cobranças</h3>
+      <p>Pagamento transparente integrado ao teu site ou bot: pagou, liberou — sem tu encostar.</p>
+      <ul><li>Baixa automática em segundos</li><li>Comprovante e acesso automáticos</li><li>Painel de vendas com PIN</li></ul>
+      <div class="from">a partir de R$ 147</div>
+    </div>
+    <div class="bcell glass">
+      <div class="ico">🎬</div><h3>Edição de Vídeo com IA</h3>
+      <p>Cortes verticais pra Reels, TikTok e Shorts com legenda karaokê sincronizada e gancho nos primeiros segundos.</p>
+      <ul><li>Ritmo rápido, retenção alta</li><li>Legenda palavra por palavra</li><li>Pacotes avulsos ou mensais</li></ul>
+      <div class="from">pacote a partir de R$ 150</div>
+    </div>
+    <div class="bcell glass">
+      <div class="ico">🎮</div><h3>Stream Pack &amp; Visual ID</h3>
+      <p>Identidade gamer/creator completa: logo, telas animadas leves pra OBS, molduras e alertas de Pix.</p>
+      <ul><li>Telas 1080p leves pra OBS</li><li>Overlays e alertas</li><li>Guia de marca</li></ul>
+    </div>
+    <div class="bcell glass wide">
+      <div class="ico">🛍️</div><h3>Estrutura de Achadinhos &amp; Afiliados</h3>
+      <p>Grupo no WhatsApp e Telegram, página de links de afiliado e robô de disparo automático pra tu lucrar com comissões da Shopee, Amazon e Mercado Livre sem postar na mão todo dia.</p>
+      <ul><li>Grupo configurado</li><li>Vitrine com teus links</li><li>Robô de ofertas automático</li></ul>
+    </div>
+  </div>
+
+  <div class="chips">
+    <span class="glass">⚡ JavaScript / TS</span><span class="glass">⚛️ React &amp; Next.js</span><span class="glass">🟢 Node.js</span><span class="glass">🐍 Python / FastAPI</span><span class="glass">🎨 Tailwind CSS</span><span class="glass">🤖 Baileys WhatsApp</span><span class="glass">▲ Vercel</span><span class="glass">🐧 Linux &amp; VPS</span><span class="glass">💳 Pix &amp; Mercado Pago</span><span class="glass">🎙️ Whisper AI</span><span class="glass">🐙 Git &amp; GitHub</span>
+  </div>
+</section>
+
+<section id="orcamento" class="wrap">
+  <span class="kicker">03 / Simulador</span>
+  <h2>Quanto custa teu projeto?</h2>
+  <p class="lead">Marca os módulos que tu precisa e vê a estimativa na hora. Depois manda direto pro meu WhatsApp, já montado.</p>
+
+  <div class="sim glass">
+    <label><input type="checkbox" id="mod-lp" checked onchange="calc()">
+      <span class="mod"><b>Link de Bio Profissional / Site Express</b><small>Página rápida com todas as tuas redes, produtos e botões para celular</small></span>
+      <span class="price">+ R$ 97</span></label>
+    <label><input type="checkbox" id="mod-bot" checked onchange="calc()">
+      <span class="mod"><b>Bot WhatsApp/Telegram (Vendas &amp; Grupos)</b><small>Atendimento 1x1, moderação de grupos ou funil 100% no automático</small></span>
+      <span class="price">+ R$ 197</span></label>
+    <label><input type="checkbox" id="mod-checkout" onchange="calc()">
+      <span class="mod"><b>Checkout Pix / Venda Automática 24/7</b><small>Cobrança Pix instantânea com liberação imediata pós-pagamento</small></span>
+      <span class="price">+ R$ 147</span></label>
+    <label><input type="checkbox" id="mod-cortes" onchange="calc()">
+      <span class="mod"><b>Pacote de Edição de Vídeos (Cortes Virais)</b><small>Shorts/Reels com legendas dinâmicas via IA e ganchos de alta retenção</small></span>
+      <span class="price">+ R$ 150</span></label>
+
+    <div class="sim-total">
+      <div><small>Investimento estimado</small><b id="total">R$ 294,00</b></div>
+      <button class="btn" onclick="enviar()">Enviar orçamento no WhatsApp →</button>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="wrap">
+  <span class="kicker">04 / Sobre</span>
+  <h2>Quem tá por trás do código</h2>
+  <div class="about">
+    <div class="glass">
+      <p>Sou <b>Davi Rian</b>, de Salvador/BA, estudante de <b>Análise e Desenvolvimento de Sistemas na UNIASSELVI</b>. Não sou agência nem “senior” de LinkedIn: sou dev que entrega — e a prova tá nos cards aí em cima, tudo no ar e funcionando.</p>
+      <p>Meu compromisso não é só com a parte técnica, é com o <b>resultado do teu negócio</b>: velocidade no celular, botão de WhatsApp onde o polegar alcança e automação que vende enquanto tu dorme.</p>
+      <p>Atendo criadores de conteúdo, lojas e delivery local, profissionais liberais e comunidades gamer e de futebol.</p>
+    </div>
+    <div class="glass">
+      <p><b>Como funciona</b></p>
+      <p>1. Tu chama no WhatsApp e conta a ideia.<br>2. Eu monto a proposta com preço fechado.<br>3. Entrego no ar, te ensino a usar e fico no suporte.</p>
+      <a class="btn" href="https://wa.me/557196815876?text=Fala%20Davi!%20Quero%20conversar%20sobre%20um%20projeto%20de%20tecnologia." target="_blank" rel="noopener">Começar agora →</a>
+    </div>
+  </div>
+</section>
+
+<div class="final wrap">
+  <span class="kicker">Bora tirar do papel?</span>
+  <h2>Teu projeto<br>no ar essa semana</h2>
+  <p class="lead" style="margin:0 auto 26px">Me chama no WhatsApp com a tua ideia — nem que seja só um áudio de 30 segundos.</p>
+  <a class="btn" href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Acessei%20seu%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20projeto." target="_blank" rel="noopener">Chamar o Davi no WhatsApp →</a>
+</div>
+
+<footer class="wrap">
+  <span>© Davi Rian · Salvador/BA · ADS UNIASSELVI</span>
+  <span><a href="https://davirian.live/">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
 </footer>
 
-    <!-- Botão Flutuante do WhatsApp -->
-    <a href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Vim%20pelo%20seu%20site%20portf%C3%B3lio%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 text-black flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all glow-effect" title="Falar no WhatsApp">
-        <i data-lucide="message-square" class="w-7 h-7 stroke-[2.5]"></i>
-    </a>
+<div class="cta-bar">
+  <a class="btn" href="https://wa.me/557196815876?text=Ol%C3%A1%20Davi!%20Acessei%20seu%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20projeto." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+</div>
 
-    <!-- Lógica da Calculadora e Lucide -->
-    <script>
-        lucide.createIcons();
-
-        // Padrão Profitize: Shader Orgânico de Aurora em Canvas2D Puro (Zero Libs 3D)
-        (function initProfitizeAurora() {
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            const canvas = document.getElementById('profitize-aurora-canvas');
-            if (!canvas) return;
-            const ctx = canvas.getContext('2d');
-            if (!ctx) return;
-
-            let t = 0;
-            const speed = 0.002;
-            const color1 = '#4f46e5';
-            const color2 = '#06b6d4';
-            const color3 = '#ec4899';
-
-            const resize = () => {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-            };
-            resize();
-            window.addEventListener('resize', resize, { passive: true });
-
-            const render = () => {
-                t += speed;
-                const { width, height } = canvas;
-                ctx.clearRect(0, 0, width, height);
-
-                const g1 = ctx.createRadialGradient(
-                    width * (0.3 + 0.2 * Math.sin(t)),
-                    height * (0.4 + 0.2 * Math.cos(t * 0.8)),
-                    20,
-                    width * 0.4,
-                    height * 0.5,
-                    width * 0.65
-                );
-                g1.addColorStop(0, color1);
-                g1.addColorStop(1, 'transparent');
-
-                const g2 = ctx.createRadialGradient(
-                    width * (0.7 + 0.2 * Math.cos(t * 1.2)),
-                    height * (0.6 + 0.2 * Math.sin(t)),
-                    20,
-                    width * 0.6,
-                    height * 0.5,
-                    width * 0.6
-                );
-                g2.addColorStop(0, color2);
-                g2.addColorStop(1, 'transparent');
-
-                const g3 = ctx.createRadialGradient(
-                    width * (0.5 + 0.25 * Math.sin(t * 0.7)),
-                    height * (0.8 + 0.15 * Math.cos(t * 1.1)),
-                    20,
-                    width * 0.5,
-                    height * 0.7,
-                    width * 0.5
-                );
-                g3.addColorStop(0, color3);
-                g3.addColorStop(1, 'transparent');
-
-                ctx.globalCompositeOperation = 'screen';
-                ctx.fillStyle = g1;
-                ctx.fillRect(0, 0, width, height);
-                ctx.fillStyle = g2;
-                ctx.fillRect(0, 0, width, height);
-                ctx.fillStyle = g3;
-                ctx.fillRect(0, 0, width, height);
-
-                requestAnimationFrame(render);
-            };
-
-            render();
-        })();
-
-        function calcBudget() {
-            let total = 0;
-            if (document.getElementById('mod-lp').checked) total += 97;
-            if (document.getElementById('mod-bot').checked) total += 197;
-            if (document.getElementById('mod-checkout').checked) total += 147;
-            if (document.getElementById('mod-painel').checked) total += 150;
-
-            document.getElementById('total-orcamento').innerText = 'R$ ' + total.toLocaleString('pt-BR', { minimumFractionDigits: 2 });
-            return total;
-        }
-
-        function enviarOrcamento() {
-            const itens = [];
-            if (document.getElementById('mod-lp').checked) itens.push("• Link de Bio Profissional / Site Express (R$ 97)");
-            if (document.getElementById('mod-bot').checked) itens.push("• Bot WhatsApp/Telegram (Vendas & Grupos) (R$ 197)");
-            if (document.getElementById('mod-checkout').checked) itens.push("• Checkout Pix / Venda Automática 24/7 (R$ 147)");
-            if (document.getElementById('mod-painel').checked) itens.push("• Pacote de Edição de Vídeos (Cortes Virais) (R$ 150)");
-
-            const total = calcBudget();
-            const msg = `*SIMULAÇÃO PROMOCIONAL - DAVI RIAN TECH*\n\n` +
-                        `Olá Davi! Vi os preços promocionais no seu site e quero fechar esse pacote:\n\n` +
-                        itens.join('\n') + `\n\n` +
-                        `🔥 *Investimento Promocional:* R$ ${total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}\n\n` +
-                        `Como faço para garantir essa condição e você começar hoje?`;
-
-            const encoded = encodeURIComponent(msg);
-            window.open(`https://wa.me/557196815876?text=${encoded}`, '_blank');
-        }
-    </script>
-
-    <!-- Banner de Consentimento LGPD -->
-    <div id="lgpd-cookie-banner" class="hidden fixed bottom-4 left-4 right-4 sm:left-6 sm:right-auto sm:max-w-md z-50 bg-slate-900/95 border border-white/15 rounded-2xl p-4 shadow-2xl backdrop-blur-md text-xs text-slate-300">
-        <p class="mb-3 leading-relaxed">
-            Usamos cookies essenciais e métricas para melhorar sua experiência na Davi Rian Tech. Veja nossa <a href="/privacidade.html" class="text-emerald-400 underline font-semibold">Política de Privacidade</a>.
-        </p>
-        <div class="flex items-center gap-2 justify-end">
-            <button id="lgpd-decline" class="px-3 py-1.5 rounded-lg border border-white/15 text-slate-300 hover:bg-white/10 transition-colors">Recusar</button>
-            <button id="lgpd-accept" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black font-semibold transition-colors">Aceitar</button>
-        </div>
-    </div>
-
-    <!-- GSAP + LGPD Consent -->
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-    <script>
-      (function () {
-        const key = 'daviriantech_lgpd_consent';
-        const banner = document.getElementById('lgpd-cookie-banner');
-        if (banner && !localStorage.getItem(key)) {
-          banner.classList.remove('hidden');
-        }
-        document.getElementById('lgpd-accept')?.addEventListener('click', function () {
-          localStorage.setItem(key, 'accepted');
-          banner?.classList.add('hidden');
-        });
-        document.getElementById('lgpd-decline')?.addEventListener('click', function () {
-          localStorage.setItem(key, 'declined');
-          banner?.classList.add('hidden');
-        });
-        window.addEventListener('DOMContentLoaded', function () {
-          if (window.gsap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            window.gsap.from('header, main > section:first-child', {
-              opacity: 0,
-              y: 16,
-              duration: 0.6,
-              stagger: 0.1,
-              ease: 'power2.out',
-              clearProps: 'transform,opacity'
-            });
-          }
-
-          // Profitize Aurora & Spotlight Hover
-          if (!document.querySelector('.profitize-aurora')) {
-            const aurora = document.createElement('div');
-            aurora.className = 'profitize-aurora';
-            aurora.setAttribute('aria-hidden', 'true');
-            document.body.prepend(aurora);
-          }
-          document.querySelectorAll('.glow-card, [class*="rounded-2xl"][class*="border"], [class*="rounded-3xl"][class*="border"]').forEach(function (card) {
-            card.classList.add('profitize-spotlight');
-            card.addEventListener('pointermove', function (e) {
-              const rect = card.getBoundingClientRect();
-              card.style.setProperty('--mouse-x', (e.clientX - rect.left) + 'px');
-              card.style.setProperty('--mouse-y', (e.clientY - rect.top) + 'px');
-            });
-          });
-
-          // Kairo: Filtros por categoria e busca instantânea
-          const kairoTabs = document.querySelectorAll('.kairo-tab');
-          const kairoSearch = document.getElementById('kairo-search');
-          const kairoCards = document.querySelectorAll('.kairo-card');
-          let activeFilter = 'all';
-
-          function filterKairoCards() {
-            const q = (kairoSearch?.value || '').trim().toLowerCase();
-            kairoCards.forEach(function (card) {
-              const cat = card.getAttribute('data-category') || '';
-              const title = card.getAttribute('data-title') || '';
-              const matchesCat = activeFilter === 'all' || cat === activeFilter;
-              const matchesQuery = !q || title.includes(q) || cat.includes(q);
-              card.style.display = matchesCat && matchesQuery ? '' : 'none';
-            });
-          }
-
-          kairoTabs.forEach(function (tab) {
-            tab.addEventListener('click', function () {
-              activeFilter = tab.getAttribute('data-filter') || 'all';
-              kairoTabs.forEach(function (t) {
-                t.classList.remove('bg-indigo-500/20', 'text-indigo-300', 'border-indigo-500/40');
-                t.classList.add('text-slate-400', 'border-transparent');
-              });
-              tab.classList.add('bg-indigo-500/20', 'text-indigo-300', 'border-indigo-500/40');
-              tab.classList.remove('text-slate-400', 'border-transparent');
-              filterKairoCards();
-            });
-          });
-          kairoSearch?.addEventListener('input', filterKairoCards);
-        });
-      })();
-    </script>
+<script>
+var MODS=[
+ {id:'mod-lp',nome:'Link de Bio Profissional / Site Express',preco:97},
+ {id:'mod-bot',nome:'Bot WhatsApp/Telegram (Vendas & Grupos)',preco:197},
+ {id:'mod-checkout',nome:'Checkout Pix / Venda Automática 24/7',preco:147},
+ {id:'mod-cortes',nome:'Pacote de Edição de Vídeos (Cortes Virais)',preco:150}
+];
+function calc(){
+  var total=0;
+  MODS.forEach(function(m){ if(document.getElementById(m.id).checked) total+=m.preco; });
+  document.getElementById('total').textContent='R$ '+total.toLocaleString('pt-BR',{minimumFractionDigits:2});
+  return total;
+}
+function enviar(){
+  var itens=[],total=calc();
+  MODS.forEach(function(m){ if(document.getElementById(m.id).checked) itens.push('• '+m.nome+' (R$ '+m.preco+')'); });
+  var msg='Olá Davi! Montei meu orçamento no seu site:\n'+(itens.length?itens.join('\n'):'• (nenhum módulo marcado)')+'\nTotal estimado: R$ '+total.toLocaleString('pt-BR',{minimumFractionDigits:2})+'\nPodemos conversar?';
+  window.open('https://wa.me/557196815876?text='+encodeURIComponent(msg),'_blank');
+}
+calc();
+</script>
 </body>
 </html>
