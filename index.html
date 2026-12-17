@@ -341,6 +341,26 @@ footer a:hover{color:var(--txt)}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+/* Auditoria de telas 17/12/2026.
+   O preflight do Tailwind (injetado depois) zerava h1/h2 (font-size:inherit)
+   e o .wrap vencia o padding do footer: especificidade maior restaura o desenho. */
+.hero h1{font-size:clamp(3.4rem,13vw,7.2rem);line-height:.95;font-weight:950;margin:18px 0 6px}
+section h2{font-size:clamp(2rem,6.5vw,3.2rem);line-height:1.05;font-weight:950;margin:10px 0 12px}
+.final h2{line-height:1.05;font-weight:950;margin:10px 0 12px}
+footer.wrap{align-items:center;padding:28px 20px 118px}
+footer a{display:inline-flex;align-items:center;min-height:40px;padding:0 6px}
+.cta-bar{transition:transform .3s ease,opacity .3s ease}
+.cta-bar.cta-hidden{transform:translateY(calc(100% + 20px));opacity:0;pointer-events:none}
+html{scroll-padding-bottom:96px}
+@media(min-width:820px){footer.wrap{padding:28px 20px 34px}}
+@media(max-width:560px){
+  nav{padding:0 12px}
+  .nav-in{padding:10px 12px;gap:10px}
+  .logo{white-space:nowrap;flex:none}
+  .nav-in .btn.small{white-space:nowrap;flex:none;padding:9px 14px;font-size:.85rem}
+  .hero{padding-top:36px}
+  .hero h1{font-size:clamp(3rem,15vw,4.2rem)}
+}
 </style>
 </head>
 <body>
@@ -560,6 +580,10 @@ function enviar(){
   window.open('https://wa.me/5571996815876?text='+encodeURIComponent(msg),'_blank');
 }
 calc();
+/* Auditoria de telas 17/12/2026: CTA fixo some enquanto o CTA do hero esta visivel */
+(function(){var bar=document.querySelector('.cta-bar'),heroCta=document.querySelector('.hero-cta');
+if(bar&&heroCta&&'IntersectionObserver' in window){bar.classList.add('cta-hidden');
+new IntersectionObserver(function(es){es.forEach(function(e){bar.classList.toggle('cta-hidden',e.isIntersecting)})},{threshold:.15}).observe(heroCta)}})();
 </script>
 </body>
 </html>
