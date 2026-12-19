@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pacote Negócio Local — site, cardápio, bot no WhatsApp e plaquinha NFC | Davi Rian Tech</title>
+<meta name="description" content="Pra lanchonete, barbearia, loja e serviço de bairro em Salvador: página ou cardápio digital, bot de atendimento no WhatsApp, plaquinhas NFC de avaliação e Pix, e manutenção mensal. Preço fechado, sem fidelidade.">
+<link rel="canonical" href="https://tech.davirian.live/pacote-local/">
+<link rel="icon" type="image/png" sizes="32x32" href="https://davirian-tech.vercel.app/assets/favicon-32x32.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.davirian.live/pacote-local/">
+<meta property="og:title" content="Teu negócio atendendo no WhatsApp mesmo com a loja fechada">
+<meta property="og:description" content="Site ou cardápio digital + bot de atendimento + plaquinha NFC de avaliação e Pix + manutenção mensal. A partir de R$ 297 de setup + R$ 79/mês.">
+<meta property="og:image" content="https://davirian-tech.vercel.app/assets/og_preview_1200x630.jpg">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-WW9ZW6DM');
+  (function(){var l=false;function load(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=GTM-WW9ZW6DM';document.head.appendChild(s);}['pointerdown','keydown','touchstart','scroll'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,2000);}})();
+</script>
+<style>
+  :root{
+    --papel:#f6f1e7; --tinta:#1c2420; --verde:#166534; --verde-escuro:#0f3d22;
+    --laranja:#c2410c; --linha:#ddd2bd; --cartao:#fffdf7; --suave:#5c665f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--papel);color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.12;letter-spacing:-.01em}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--linha);padding:14px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .marca{font-weight:800;font-size:1.05rem}
+  .marca span{color:var(--verde)}
+  .topo-cta{background:var(--verde);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:.95rem;white-space:nowrap}
+  .hero{padding-top:52px;padding-bottom:40px}
+  .selo{display:inline-block;border:1px solid var(--verde);color:var(--verde-escuro);border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:18px}
+  h1{font-size:clamp(2rem,6.2vw,3.4rem);max-width:15ch}
+  h1 em{color:var(--verde);font-style:normal}
+  .sub{font-size:1.12rem;color:var(--suave);max-width:56ch;margin:18px 0 26px}
+  .cta-linha{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .cta{background:var(--verde);color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:16px 26px;border-radius:14px;display:inline-flex;gap:10px;align-items:center}
+  .cta:hover,.topo-cta:hover{background:var(--verde-escuro)}
+  .cta:focus-visible,a:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+  .micro{font-size:.9rem;color:var(--suave)}
+  section{padding:44px 0}
+  section+section{border-top:1px solid var(--linha)}
+  h2{font-size:clamp(1.55rem,4.4vw,2.2rem);margin-bottom:10px}
+  .intro{color:var(--suave);max-width:62ch;margin-bottom:26px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:16px;padding:22px}
+  .cartao svg{width:30px;height:30px;stroke:var(--verde);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+  .cartao h3{font-size:1.18rem;margin-bottom:8px}
+  .cartao p{color:var(--suave);font-size:.98rem}
+  .passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;counter-reset:passo}
+  .passo{background:var(--cartao);border:1px solid var(--linha);border-radius:16px;padding:22px}
+  .passo::before{counter-increment:passo;content:counter(passo);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--laranja);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+  .passo h3{font-size:1.12rem;margin-bottom:6px}
+  .passo p{color:var(--suave);font-size:.97rem}
+  .planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:stretch}
+  .plano{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+  .plano.destaque{border:2px solid var(--verde)}
+  .plano .tag{align-self:flex-start;background:var(--verde);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+  .plano h3{font-size:1.35rem}
+  .preco{margin:14px 0 4px}
+  .preco b{font-size:1.9rem}
+  .preco span{color:var(--suave)}
+  .setup{color:var(--suave);font-size:.95rem;margin-bottom:16px}
+  .plano ul{list-style:none;margin-bottom:22px;display:grid;gap:9px}
+  .plano li{padding-left:26px;position:relative;font-size:.98rem}
+  .plano li::before{content:"";position:absolute;left:2px;top:7px;width:12px;height:7px;border-left:3px solid var(--verde);border-bottom:3px solid var(--verde);transform:rotate(-45deg)}
+  .plano .cta{margin-top:auto;justify-content:center}
+  .plano .cta.claro{background:transparent;color:var(--verde-escuro);border:2px solid var(--verde)}
+  .nota{margin-top:18px;color:var(--suave);font-size:.94rem;max-width:70ch}
+  .prova{background:var(--verde-escuro);color:#f2efe4;border-radius:20px;padding:30px}
+  .prova h2{color:#fff}
+  .prova p{color:#cfd8cc;max-width:64ch}
+  .prova .numeros{display:flex;flex-wrap:wrap;gap:28px;margin-top:22px}
+  .prova .numeros b{display:block;font-size:1.7rem;color:#fff;font-family:Georgia,serif}
+  .prova .numeros span{font-size:.9rem;color:#cfd8cc}
+  details{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+  summary{font-weight:700;cursor:pointer;font-size:1.02rem}
+  details p{color:var(--suave);margin-top:10px}
+  .final{text-align:center;padding-top:56px;padding-bottom:56px}
+  .final h2{max-width:22ch;margin:0 auto 14px}
+  .final p{color:var(--suave);max-width:52ch;margin:0 auto 26px}
+  footer{border-top:1px solid var(--linha);padding:26px 0 90px;color:var(--suave);font-size:.92rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+  footer a{color:var(--verde-escuro)}
+  .fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:10}
+  .fixo a{display:flex;justify-content:center;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:16px;border-radius:14px}
+  @media(min-width:760px){.fixo{display:none}footer{padding-bottom:26px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="marca">Davi Rian <span>Tech</span></div>
+    <a class="topo-cta" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20saber%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Chamar no WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="selo">Pra negócio de bairro em Salvador</span>
+    <h1>Teu negócio atendendo no WhatsApp <em>mesmo com a loja fechada</em></h1>
+    <p class="sub">Página ou cardápio digital, bot de atendimento no WhatsApp e plaquinha NFC no balcão pra avaliação e Pix — montado, testado e mantido por mim. Tu cuidas do negócio; a estrutura digital roda sozinha.</p>
+    <div class="cta-linha">
+      <a class="cta" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20saber%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Quero o pacote pro meu negócio</a>
+      <span class="micro">A partir de R$ 297 de setup + R$ 79/mês · sem fidelidade</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>O que entra no pacote</h2>
+      <p class="intro">Quatro peças que se completam. Sozinhas, cada uma ajuda pouco; juntas, o cliente acha, pede, paga e avalia sem tu parares o que estás fazendo.</p>
+      <div class="grade">
+        <article class="cartao">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
+          <h3>Página ou cardápio digital</h3>
+          <p>Teus produtos, preços, horário e localização numa página rápida no celular, com botão direto pro teu WhatsApp. Atualizar preço não vira novela.</p>
+        </article>
+        <article class="cartao">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4-7.5L21 3l-1.2 4A8.96 8.96 0 0 1 21 12z"/><path d="M8.5 10.5c.5 2.5 2.5 4.5 5 5l1.5-1.5 3 1c-.3 1.7-1.6 2.5-3.2 2.3C9.6 16.6 6.4 13.4 5.7 8.2 5.5 6.6 6.3 5.3 8 5l1 3-1.5 1.5z" transform="scale(.82) translate(2 2)"/></svg>
+          <h3>Bot de atendimento no WhatsApp</h3>
+          <p>Responde horário, endereço e catálogo, recebe o pedido e te chama quando precisa de gente. Roda 24 horas num servidor meu, sem celular ligado na tomada.</p>
+        </article>
+        <article class="cartao">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8.5a5 5 0 0 1 0 7M9.5 6a8.5 8.5 0 0 1 0 12M13 3.5a12 12 0 0 1 0 17"/></svg>
+          <h3>Plaquinha NFC no balcão</h3>
+          <p>O cliente encosta o celular e cai direto na tua avaliação do Google, no teu Instagram ou na tua chave Pix. Avaliação boa é o que faz o próximo cliente te achar.</p>
+        </article>
+        <article class="cartao">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.7l-3 3 1.4 1.4 3-3a4 4 0 0 1-5.3 4.6L7 18a2.1 2.1 0 0 1-3-3l9.2-9.2a4 4 0 0 1 1.3.7z"/></svg>
+          <h3>Manutenção mensal</h3>
+          <p>Preço mudou, item novo, horário novo: tu mandas no meu WhatsApp e eu atualizo. Se algo cair, quem percebe e conserta sou eu, não o teu cliente.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <p class="intro">Sem reunião longa e sem tu precisares entender de tecnologia.</p>
+      <div class="passos">
+        <article class="passo">
+          <h3>Tu me contas do negócio</h3>
+          <p>Um áudio ou uma conversa curta: o que vendes, preços, horário e o que mais te perguntam no WhatsApp.</p>
+        </article>
+        <article class="passo">
+          <h3>Eu monto e te mostro funcionando</h3>
+          <p>Página no ar, bot respondendo e plaquinha configurada. Tu testas no teu celular antes de pagar a mensalidade.</p>
+        </article>
+        <article class="passo">
+          <h3>Tu só atendes quem quer comprar</h3>
+          <p>O bot filtra a dúvida repetida e te entrega o cliente pronto. A manutenção mensal cuida do resto.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="planos">
+    <div class="wrap">
+      <h2>Planos com preço fechado</h2>
+      <p class="intro">Setup é o valor único da montagem. A mensalidade cobre hospedagem, bot rodando 24 horas e manutenção. Sem fidelidade: cancelou, parou de pagar.</p>
+      <div class="planos">
+        <article class="plano">
+          <h3>Essencial</h3>
+          <p class="preco"><b>R$ 79</b> <span>/mês</span></p>
+          <p class="setup">+ R$ 297 de setup (único)</p>
+          <ul>
+            <li>Página ou cardápio digital com teus produtos e preços</li>
+            <li>Botão direto pro teu WhatsApp</li>
+            <li>2 plaquinhas NFC (avaliação, Instagram ou Pix)</li>
+            <li>Manutenção: 1 ajuste por mês</li>
+          </ul>
+          <a class="cta claro" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Essencial%20do%20Pacote%20Neg%C3%B3cio%20Local.">Quero o Essencial</a>
+        </article>
+        <article class="plano destaque">
+          <span class="tag">Mais escolhido</span>
+          <h3>Completo</h3>
+          <p class="preco"><b>R$ 129</b> <span>/mês</span></p>
+          <p class="setup">+ R$ 450 de setup (único)</p>
+          <ul>
+            <li>Tudo do Essencial</li>
+            <li>Bot de atendimento no WhatsApp: catálogo, horário, endereço e recebimento de pedido</li>
+            <li>6 plaquinhas NFC pra mesa e balcão</li>
+            <li>Manutenção com ajustes de preço e item quando precisar</li>
+          </ul>
+          <a class="cta" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Completo%20do%20Pacote%20Neg%C3%B3cio%20Local.">Quero o Completo</a>
+        </article>
+        <article class="plano">
+          <h3>Premium</h3>
+          <p class="preco"><b>R$ 199</b> <span>/mês</span></p>
+          <p class="setup">+ R$ 697 de setup (único)</p>
+          <ul>
+            <li>Tudo do Completo</li>
+            <li>12 plaquinhas NFC</li>
+            <li>1 vídeo curto por mês do teu negócio pra postar</li>
+            <li>Suporte prioritário e resumo mensal do que o bot atendeu</li>
+          </ul>
+          <a class="cta claro" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Premium%20do%20Pacote%20Neg%C3%B3cio%20Local.">Quero o Premium</a>
+        </article>
+      </div>
+      <p class="nota">O bot atende no número do teu negócio ou num número combinado na contratação — número não está incluso no preço. O pagamento do teu cliente é combinado no WhatsApp, do jeito que tu já fazes hoje; eu não prometo Pix automático que ainda não está ligado. Precisas só do bot pra um grupo, sem site nem plaquinha? Aí é o <a href="https://bot.davirian.live/alugar">Rian Bot a partir de R$ 14,90/mês</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="prova">
+        <h2>Não é promessa de curso. É o que já roda nos meus projetos.</h2>
+        <p>Sou Davi Rian, de Salvador, estudante de Análise e Desenvolvimento de Sistemas. A mesma estrutura que vendo aqui toca minha loja, meu bot e minhas comunidades todos os dias — clica nos projetos e testa tu mesmo antes de fechar.</p>
+        <div class="numeros">
+          <div><b>368</b><span>comandos no meu bot de WhatsApp</span></div>
+          <div><b>24/7</b><span>servidor próprio, sem celular na tomada</span></div>
+          <div><b>200+</b><span>membros na comunidade que eu administro</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Perguntas de quem tem negócio</h2>
+      <p class="intro">As objeções reais, respondidas sem enrolação.</p>
+      <details>
+        <summary>Já tenho Instagram. Pra que site ou cardápio?</summary>
+        <p>Instagram mostra, mas não organiza preço nem recebe pedido. A página é o link que tu mandas quando perguntam “manda o cardápio” — abre rápido, com preço e botão de pedir, sem a pessoa caçar nos destaques.</p>
+      </details>
+      <details>
+        <summary>Não entendo nada de tecnologia. Vou dar conta?</summary>
+        <p>Não precisas. Tu me mandas foto do cardápio ou um áudio com os preços e eu monto. Pra mudar qualquer coisa depois, é uma mensagem no meu WhatsApp.</p>
+      </details>
+      <details>
+        <summary>Como a plaquinha NFC funciona?</summary>
+        <p>Ela fica no balcão ou na mesa. O cliente encosta o celular nela e abre direto o que a gente configurou: tua avaliação no Google, teu Instagram ou tua chave Pix. Sem aplicativo e sem digitar nada.</p>
+      </details>
+      <details>
+        <summary>O bot vai responder errado pro meu cliente?</summary>
+        <p>Ele responde só o que a gente cadastrar junto: horário, endereço, catálogo e preços. Quando a pergunta foge disso, ele te chama em vez de inventar resposta.</p>
+      </details>
+      <details>
+        <summary>Em quanto tempo fica pronto?</summary>
+        <p>Depois que tu me passas produtos e preços, a página e o bot costumam ficar prontos em poucos dias. As plaquinhas eu configuro e te entrego prontas pra usar.</p>
+      </details>
+      <details>
+        <summary>E se eu quiser cancelar?</summary>
+        <p>Sem fidelidade e sem multa: tu avisas, a mensalidade para. O setup cobre o trabalho de montagem que já foi feito.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Em breve: recuperar cliente parado</h2>
+      <p class="intro">Pra negócio com lista de clientes antigos, estou desenhando um módulo de reativação com botões no WhatsApp — só pra base do próprio negócio, com permissão da pessoa:</p>
+      <div class="grade">
+        <article class="cartao"><h3>“Continuar atendimento”</h3><p>A conversa segue com o bot ou contigo, sem custo de conversa nova.</p></article>
+        <article class="cartao"><h3>“Falar em outro momento”</h3><p>A pessoa entra numa lista de retorno pra ser chamada depois, na hora certa.</p></article>
+        <article class="cartao"><h3>“Não tenho interesse”</h3><p>Sai da lista na hora. Sem insistência, sem denúncia, sem risco pro teu número.</p></article>
+      </div>
+      <p class="nota">Ainda é desenho, não está à venda. Quem já é cliente do pacote entra primeiro quando abrir.</p>
+    </div>
+  </section>
+
+  <div class="wrap final">
+    <h2>Quer ver funcionando no teu negócio?</h2>
+    <p>Me chama no WhatsApp com o nome do teu negócio. Eu te mostro uma prévia montada com a tua cara antes de tu decidires qualquer coisa.</p>
+    <a class="cta" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20ver%20uma%20pr%C3%A9via%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Pedir minha prévia no WhatsApp</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Davi Rian Tech · Salvador/BA</span>
+    <span><a href="https://tech.davirian.live/">Projetos e serviços</a> · <a href="https://bot.davirian.live/alugar">Rian Bot pra grupos</a></span>
+    <span>Preços fechados nesta página. Setup único + mensalidade sem fidelidade.</span>
+  </div>
+</footer>
+
+<div class="fixo">
+  <a href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20saber%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Quero o pacote pro meu negócio</a>
+</div>
+</body>
+</html>
