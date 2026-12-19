@@ -368,7 +368,7 @@ html{scroll-padding-bottom:96px}
 <nav><div class="nav-in glass">
   <a class="logo" href="#">DAVI<b>.</b>RIAN</a>
   <div class="nav-links">
-    <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#orcamento">Orçamento</a><a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="/pacote-local/">Pacote Local</a><a href="#orcamento">Orçamento</a><a href="#sobre">Sobre</a>
   </div>
   <a class="btn small" href="https://wa.me/5571996815876?text=Fala%20Davi!%20Quero%20conversar%20sobre%20um%20projeto%20de%20tecnologia." target="_blank" rel="noopener">Chamar no WhatsApp</a>
 </div></nav>
@@ -490,6 +490,12 @@ html{scroll-padding-bottom:96px}
       <ul><li>Telas 1080p leves pra OBS</li><li>Overlays e alertas</li><li>Guia de marca</li></ul>
     </div>
     <div class="bcell glass wide">
+      <div class="ico">🏪</div><h3>Pacote Negócio Local (Site + Bot + NFC)</h3>
+      <p>Pra lanchonete, barbearia, clínica, loja e serviço de bairro: página ou cardápio digital, bot de atendimento 24/7 no WhatsApp, plaquinhas NFC (Google Avaliações, Instagram e Pix) e manutenção mensal.</p>
+      <ul><li>Site ou cardápio digital rápido</li><li>Bot WhatsApp 24/7 + Plaquinhas NFC</li><li>Setup fechado + manutenção sem fidelidade</li></ul>
+      <div class="from">a partir de R$ 297 + R$ 79/mês · <a href="/pacote-local/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ver planos completos →</a></div>
+    </div>
+    <div class="bcell glass wide">
       <div class="ico">🛍️</div><h3>Estrutura de Achadinhos &amp; Afiliados</h3>
       <p>Grupo no WhatsApp e Telegram, página de links de afiliado e robô de disparo automático pra tu lucrar com comissões da Shopee, Amazon e Mercado Livre sem postar na mão todo dia.</p>
       <ul><li>Grupo configurado</li><li>Vitrine com teus links</li><li>Robô de ofertas automático</li></ul>
@@ -519,6 +525,9 @@ html{scroll-padding-bottom:96px}
     <label><input type="checkbox" id="mod-cortes" onchange="calc()">
       <span class="mod"><b>Pacote de Edição de Vídeos (Cortes Virais)</b><small>Shorts/Reels com legendas dinâmicas via IA e ganchos de alta retenção</small></span>
       <span class="price">+ R$ 150</span></label>
+    <label><input type="checkbox" id="mod-local" onchange="calc()">
+      <span class="mod"><b>Pacote Negócio Local (Site/Cardápio + Bot + NFC)</b><small>Estrutura completa para comércio local + manutenção opcional de R$ 79/mês</small></span>
+      <span class="price">+ R$ 297</span></label>
 
     <div class="sim-total">
       <div><small>Investimento estimado</small><b id="total">R$ 294,00</b></div>
@@ -553,7 +562,7 @@ html{scroll-padding-bottom:96px}
 
 <footer class="wrap">
   <span>© Davi Rian · Salvador/BA · ADS UNIASSELVI</span>
-  <span><a href="https://davirian.live/">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
+  <span><a href="/pacote-local/">Pacote Local</a> · <a href="https://davirian.live/">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
 </footer>
 
 <div class="cta-bar">
@@ -565,7 +574,8 @@ var MODS=[
  {id:'mod-lp',nome:'Link de Bio Profissional / Site Express',preco:97},
  {id:'mod-bot',nome:'Bot WhatsApp/Telegram (Vendas & Grupos)',preco:197},
  {id:'mod-checkout',nome:'Checkout Pix / Venda Automática 24/7',preco:147},
- {id:'mod-cortes',nome:'Pacote de Edição de Vídeos (Cortes Virais)',preco:150}
+ {id:'mod-cortes',nome:'Pacote de Edição de Vídeos (Cortes Virais)',preco:150},
+ {id:'mod-local',nome:'Pacote Negócio Local (Site/Cardápio + Bot + NFC + R$ 79/mês opcional)',preco:297}
 ];
 function calc(){
   var total=0;
