@@ -420,7 +420,7 @@ html{scroll-padding-bottom:96px}
       <h3>Rian Bot</h3>
       <p>Bot de WhatsApp universal pra alugar, com 368 comandos — gamer, futebol, dinheiro, dev e muito mais. Modera grupos e atende no 1x1, 24/7 num servidor próprio. Planos a partir de R$ 14,90/mês, teste de 3 dias; pagamento e ativação combinados no WhatsApp.</p>
       <div class="meta"><span>Node.js + Baileys</span><span>VPS 24/7</span><span>Aluguel mensal</span></div>
-      <div class="foot"><span class="url">bot.davirian.live/alugar</span><a class="go" href="https://bot.davirian.live/alugar" target="_blank" rel="noopener">Ver planos →</a></div>
+      <div class="foot"><span class="url">bot.davirian.live/alugar</span><a class="go" href="https://bot.davirian.live/alugar?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech" target="_blank" rel="noopener">Ver planos →</a></div>
     </article>
 
     <article class="pcard" style="--c1:#7c2d12;--c2:#431407">
@@ -436,7 +436,7 @@ html{scroll-padding-bottom:96px}
       <h3>Comunidade FutGamer</h3>
       <p>Portal da comunidade gamer e de futebol de Salvador: 8 grupos vivos de WhatsApp — X1, Free Fire, peladas, freestyle, setup e tech — com visual novo e entrada em um toque.</p>
       <div class="meta"><span>8 grupos vivos</span><span>Gamer + futebol</span><span>Salvador/BA</span></div>
-      <div class="foot"><span class="url">davirian.live</span><a class="go" href="https://davirian.live/" target="_blank" rel="noopener">Entrar →</a></div>
+      <div class="foot"><span class="url">davirian.live</span><a class="go" href="https://davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech" target="_blank" rel="noopener">Entrar →</a></div>
     </article>
 
     <article class="pcard" style="--c1:#9d174d;--c2:#500724">
@@ -444,7 +444,7 @@ html{scroll-padding-bottom:96px}
       <h3>Família em Foco</h3>
       <p>Aplicativo web pra organizar a rotina e o crescimento da família, direto do navegador do celular, sem instalar nada.</p>
       <div class="meta"><span>App web</span><span>Mobile-first</span><span>Sem download</span></div>
-      <div class="foot"><span class="url">familia.davirian.live</span><a class="go" href="https://familia.davirian.live/" target="_blank" rel="noopener">Abrir app →</a></div>
+      <div class="foot"><span class="url">familia.davirian.live</span><a class="go" href="https://familia.davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech" target="_blank" rel="noopener">Abrir app →</a></div>
     </article>
   </div>
 </section>
@@ -562,7 +562,7 @@ html{scroll-padding-bottom:96px}
 
 <footer class="wrap">
   <span>© Davi Rian · Salvador/BA · ADS UNIASSELVI</span>
-  <span><a href="/pacote-local/">Pacote Local</a> · <a href="https://davirian.live/">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
+  <span><a href="/pacote-local/">Pacote Local</a> · <a href="https://davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
 </footer>
 
 <div class="cta-bar">
@@ -594,6 +594,11 @@ calc();
 (function(){var bar=document.querySelector('.cta-bar'),heroCta=document.querySelector('.hero-cta');
 if(bar&&heroCta&&'IntersectionObserver' in window){bar.classList.add('cta-hidden');
 new IntersectionObserver(function(es){es.forEach(function(e){bar.classList.toggle('cta-hidden',e.isIntersecting)})},{threshold:.15}).observe(heroCta)}})();
+</script>
+<!-- ecossistema: funil entrou -> cta_click (GTM/dataLayer existente) -->
+<script>
+window.dataLayer=window.dataLayer||[];dataLayer.push({event:'entrou',origem_site:'tech',mundo:'tech'});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(h.indexOf('utm_source=')>-1||/wa\.me|chat\.whatsapp\.com/.test(h)){dataLayer.push({event:'cta_click',origem_site:'tech',mundo:'tech',cta_id:a.getAttribute('data-track')||(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,60),destino:h.split('?')[0]});}},true);
 </script>
 </body>
 </html>

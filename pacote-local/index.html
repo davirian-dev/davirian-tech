@@ -214,7 +214,7 @@
           <a class="cta claro" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Premium%20do%20Pacote%20Neg%C3%B3cio%20Local.">Quero o Premium</a>
         </article>
       </div>
-      <p class="nota">O bot atende no número do teu negócio ou num número combinado na contratação — número não está incluso no preço. O pagamento do teu cliente é combinado no WhatsApp, do jeito que tu já fazes hoje; eu não prometo Pix automático que ainda não está ligado. Precisas só do bot pra um grupo, sem site nem plaquinha? Aí é o <a href="https://bot.davirian.live/alugar">Rian Bot a partir de R$ 14,90/mês</a>.</p>
+      <p class="nota">O bot atende no número do teu negócio ou num número combinado na contratação — número não está incluso no preço. O pagamento do teu cliente é combinado no WhatsApp, do jeito que tu já fazes hoje; eu não prometo Pix automático que ainda não está ligado. Precisas só do bot pra um grupo, sem site nem plaquinha? Aí é o <a href="https://bot.davirian.live/alugar?utm_source=pacote_local&utm_medium=cross_link&utm_campaign=ecossistema_tech">Rian Bot a partir de R$ 14,90/mês</a>.</p>
     </div>
   </section>
 
@@ -307,7 +307,7 @@
 <footer>
   <div class="wrap">
     <span>Davi Rian Tech · Salvador/BA</span>
-    <span><a href="https://tech.davirian.live/">Projetos e serviços</a> · <a href="https://bot.davirian.live/alugar">Rian Bot pra grupos</a></span>
+    <span><a href="https://tech.davirian.live/?utm_source=pacote_local&utm_medium=cross_link&utm_campaign=ecossistema_tech">Projetos e serviços</a> · <a href="https://bot.davirian.live/alugar?utm_source=pacote_local&utm_medium=cross_link&utm_campaign=ecossistema_tech">Rian Bot pra grupos</a></span>
     <span>Preços fechados nesta página. Setup único + mensalidade sem fidelidade.</span>
   </div>
 </footer>
@@ -334,6 +334,11 @@
   var frame=document.getElementById('form-lead'),cargas=0;
   if(frame){frame.addEventListener('load',function(){cargas++;if(cargas===1)medir('funil_form_aberto',origem);if(cargas===2)medir('funil_lead',origem);});}
 })();
+</script>
+<!-- ecossistema: funil entrou -> cta_click (GTM/dataLayer existente) -->
+<script>
+window.dataLayer=window.dataLayer||[];dataLayer.push({event:'entrou',origem_site:'pacote_local',mundo:'tech'});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(h.indexOf('utm_source=')>-1||/wa\.me|chat\.whatsapp\.com/.test(h)){dataLayer.push({event:'cta_click',origem_site:'pacote_local',mundo:'tech',cta_id:a.getAttribute('data-track')||(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,60),destino:h.split('?')[0]});}},true);
 </script>
 </body>
 </html>
