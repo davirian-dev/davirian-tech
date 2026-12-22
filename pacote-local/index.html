@@ -91,6 +91,14 @@
   .fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:10}
   .fixo a{display:flex;justify-content:center;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:16px;border-radius:14px}
   @media(min-width:760px){.fixo{display:none}footer{padding-bottom:26px}}
+
+  .diag{background:var(--cartao);border:2px solid var(--verde);border-radius:20px;padding:28px}
+  .diag .recebe{display:grid;gap:9px;margin:16px 0 6px;list-style:none}
+  .diag .recebe li{padding-left:26px;position:relative}
+  .diag .recebe li::before{content:"";position:absolute;left:2px;top:7px;width:12px;height:7px;border-left:3px solid var(--verde);border-bottom:3px solid var(--verde);transform:rotate(-45deg)}
+  .form-embed{margin-top:20px;border:1px solid var(--linha);border-radius:16px;overflow:hidden;background:#fff}
+  .form-embed iframe{display:block;width:100%;height:1180px;border:0}
+  @media(max-width:560px){.diag{padding:20px}.form-embed iframe{height:1320px}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -109,7 +117,7 @@
     <p class="sub">Página ou cardápio digital, bot de atendimento no WhatsApp e plaquinha NFC no balcão pra avaliação e Pix — montado, testado e mantido por mim. Tu cuidas do negócio; a estrutura digital roda sozinha.</p>
     <div class="cta-linha">
       <a class="cta" href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20saber%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Quero o pacote pro meu negócio</a>
-      <span class="micro">A partir de R$ 297 de setup + R$ 79/mês · sem fidelidade</span>
+      <span class="micro">A partir de R$ 297 de setup + R$ 79/mês · sem fidelidade · <a href="#diagnostico" style="color:var(--verde-escuro);font-weight:700">ou pede o diagnóstico grátis</a></span>
     </div>
   </div>
 
@@ -216,7 +224,7 @@
         <h2>Não é promessa de curso. É o que já roda nos meus projetos.</h2>
         <p>Sou Davi Rian, de Salvador, estudante de Análise e Desenvolvimento de Sistemas. A mesma estrutura que vendo aqui toca minha loja, meu bot e minhas comunidades todos os dias — clica nos projetos e testa tu mesmo antes de fechar.</p>
         <div class="numeros">
-          <div><b>368</b><span>comandos no meu bot de WhatsApp</span></div>
+          <div><b>286</b><span>comandos no plano Completo do meu bot</span></div>
           <div><b>24/7</b><span>servidor próprio, sem celular na tomada</span></div>
           <div><b>200+</b><span>membros na comunidade que eu administro</span></div>
         </div>
@@ -268,6 +276,27 @@
     </div>
   </section>
 
+
+  <section id="diagnostico">
+    <div class="wrap">
+      <div class="diag">
+        <span class="selo">Diagnóstico grátis</span>
+        <h2>Descobre onde teu negócio perde pedido</h2>
+        <p class="intro" style="margin-bottom:0">Preenche aqui embaixo que eu olho como teu negócio aparece hoje no Instagram, no Google e no WhatsApp — e te mando o diagnóstico no teu WhatsApp:</p>
+        <ul class="recebe">
+          <li><b>3 pontos</b> que podem estar te fazendo perder pedido hoje</li>
+          <li>Qual plano do pacote resolve cada um — <b>ou se nenhum resolve, eu falo também</b></li>
+          <li>Sem custo, sem compromisso e sem pagamento neste formulário</li>
+        </ul>
+        <p class="nota"><b>Prazo realista:</b> respondo em até 2 dias úteis, em horário comercial. É manual, feito por mim — não é robô nem resposta automática. Teus dados ficam só pra esse diagnóstico e pro contato sobre o pacote, sem repasse pra terceiros; pra pedir exclusão, é só chamar no WhatsApp. <a href="https://tech.davirian.live/privacidade.html">Política de privacidade</a>.</p>
+        <div class="form-embed">
+          <iframe id="form-lead" title="Formulário do diagnóstico grátis do Pacote Negócio Local" src="https://docs.google.com/forms/d/e/1FAIpQLSfC7aN2znVtZ9xkSPnzIS7Xao2yWxZcuN64aKzcFHB_0l6iRA/viewform?embedded=true" loading="lazy">Carregando o formulário…</iframe>
+        </div>
+        <p class="nota">Não carregou? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfC7aN2znVtZ9xkSPnzIS7Xao2yWxZcuN64aKzcFHB_0l6iRA/viewform" rel="noopener">Abre o formulário em outra aba</a> ou chama direto no WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
   <div class="wrap final">
     <h2>Quer ver funcionando no teu negócio?</h2>
     <p>Me chama no WhatsApp com o nome do teu negócio. Eu te mostro uma prévia montada com a tua cara antes de tu decidires qualquer coisa.</p>
@@ -286,5 +315,25 @@
 <div class="fixo">
   <a href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20saber%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Quero o pacote pro meu negócio</a>
 </div>
+<script>
+/* Funil medido (22/12/2026): entrou -> CTA -> lead, mesmos nomes nos sites do Davi */
+(function(){
+  var pagina='pacote-local';
+  function medir(ev,extra){try{var p=Object.assign({pagina:pagina},extra||{});window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:ev},p));if(window.gtag)gtag('event',ev,p);}catch(e){}}
+  var qs=new URLSearchParams(location.search);
+  ['utm_source','utm_medium','utm_campaign'].forEach(function(k){var v=qs.get(k);if(v){try{sessionStorage.setItem(k,v)}catch(e){}}});
+  var origem={};['utm_source','utm_medium','utm_campaign'].forEach(function(k){try{var v=sessionStorage.getItem(k);if(v)origem[k]=v}catch(e){}});
+  medir('funil_entrou',origem);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a)return;
+    var href=a.getAttribute('href')||'';
+    if(href.indexOf('wa.me')>-1)medir('funil_cta',Object.assign({cta:'whatsapp',texto:(a.textContent||'').trim().slice(0,60)},origem));
+    else if(href==='#diagnostico'||href==='#pedir-teste')medir('funil_cta',Object.assign({cta:'formulario'},origem));
+  },true);
+  /* O formulario e do Google (iframe): 1a carga = abriu, 2a carga = tela de confirmacao do envio */
+  var frame=document.getElementById('form-lead'),cargas=0;
+  if(frame){frame.addEventListener('load',function(){cargas++;if(cargas===1)medir('funil_form_aberto',origem);if(cargas===2)medir('funil_lead',origem);});}
+})();
+</script>
 </body>
 </html>
