@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://davirian.dev/sitemap.xml
+Sitemap: https://tech.davirian.live/sitemap.xml
