@@ -361,6 +361,17 @@ html{scroll-padding-bottom:96px}
   .hero{padding-top:36px}
   .hero h1{font-size:clamp(3rem,15vw,4.2rem)}
 }
+
+/* Alvos de toque >=44px (23/12/2026, padrao lote 3): so pointer coarse,
+   desenho no mouse intacto. Checkbox do simulador 24px = piso AA; o label
+   inteiro (card do modulo) ja e o alvo clicavel e passa de 44. */
+@media (pointer:coarse){
+  .logo{display:inline-flex;align-items:center;min-height:44px}
+  .btn{min-height:44px}
+  .nav-links a{display:inline-flex;align-items:center;min-height:44px}
+  footer a{min-height:44px;min-width:44px;justify-content:center}
+  .sim input{width:24px;height:24px}
+}
 </style>
 </head>
 <body>
