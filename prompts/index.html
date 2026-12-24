@@ -738,7 +738,7 @@ document.addEventListener('click',function(e){
     var text=document.getElementById(btn.dataset.copy).textContent;
     function done(){btn.textContent='Copiado';btn.classList.add('done');setTimeout(function(){btn.textContent='Copiar prompt';btn.classList.remove('done');},1800);}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});}else{fallback();}
-    function fallback(){var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(_ ){}ta.remove();}
+    function fallback(){var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(_ ){}ta.remove();if(ok){done();}else{btn.textContent='Não copiou — abra o prompt e copie na mão';setTimeout(function(){btn.textContent='Copiar prompt';},2600);}}
     dataLayer.push({event:'prompts_copiar',origem_site:'tech',prompt:btn.dataset.title});
     return;
   }

@@ -88,7 +88,9 @@
   footer{border-top:1px solid var(--linha);padding:26px 0 90px;color:var(--suave);font-size:.92rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
   footer a{color:var(--verde-escuro)}
-  .fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:10}
+  .fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:10;transform:translateY(140%);transition:transform .25s ease}
+  .fixo.visivel{transform:none}
+  @media(prefers-reduced-motion:reduce){.fixo{transition:none}}
   .fixo a{display:flex;justify-content:center;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:16px;border-radius:14px}
   @media(min-width:760px){.fixo{display:none}footer{padding-bottom:26px}}
 
@@ -315,6 +317,10 @@
 <div class="fixo">
   <a href="https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20saber%20do%20Pacote%20Neg%C3%B3cio%20Local%20pro%20meu%20neg%C3%B3cio.">Quero o pacote pro meu negócio</a>
 </div>
+<script>
+/* CTA fixo so aparece depois que o CTA do hero sai da tela (sem duplicar no 360px) */
+(function(){var fixo=document.querySelector('.fixo'),hero=document.querySelector('.hero .cta-linha');if(!fixo)return;if(!hero||!('IntersectionObserver' in window)){fixo.classList.add('visivel');return;}new IntersectionObserver(function(es){fixo.classList.toggle('visivel',!es[0].isIntersecting);},{rootMargin:'-8px 0px 0px 0px'}).observe(hero);})();
+</script>
 <script>
 /* Funil medido (22/12/2026): entrou -> CTA -> lead, mesmos nomes nos sites do Davi */
 (function(){
