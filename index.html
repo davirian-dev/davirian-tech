@@ -365,11 +365,16 @@ html{scroll-padding-bottom:96px}
 /* Alvos de toque >=44px (23/12/2026, padrao lote 3): so pointer coarse,
    desenho no mouse intacto. Checkbox do simulador 24px = piso AA; o label
    inteiro (card do modulo) ja e o alvo clicavel e passa de 44. */
-@media (pointer:coarse){
+/* 25/12/2026: era pointer:coarse; virou largura porque hibrido/teclado no
+   celular escapava do piso e a medicao em 360/390 nao provava. Mesmo desenho. */
+@media (max-width:820px){
   .logo{display:inline-flex;align-items:center;min-height:44px}
   .btn{min-height:44px}
   .nav-links a{display:inline-flex;align-items:center;min-height:44px}
   footer a{min-height:44px;min-width:44px;justify-content:center}
+  .pcard .go{display:inline-flex;align-items:center;min-height:44px}
+  .bcell .from a{display:inline-flex;align-items:center;min-height:44px}
+  button{min-width:44px;min-height:44px}
   .sim input{width:24px;height:24px}
 }
 </style>

@@ -102,7 +102,19 @@
   .form-embed iframe{display:block;width:100%;height:1180px;border:0}
   @media(max-width:560px){.diag{padding:20px}.form-embed iframe{height:1320px}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* Alvos de toque >=44px no celular (25/12/2026, medido 360/390: summary
+     25px, rodape 20px, link do diagnostico 19px). So largura de celular. */
+  @media(max-width:760px){
+    .topo-cta{display:inline-flex;align-items:center;min-height:44px}
+    summary{display:flex;align-items:center;min-height:44px}
+    footer a{display:inline-flex;align-items:center;min-height:44px}
+    .micro a,.nota a,.diag a{display:inline-flex;align-items:center;min-height:44px}
+  }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"Pacote Negócio Local — site, cardápio, bot no WhatsApp e plaquinha NFC","provider":{"@type":"Person","name":"Davi Rian","url":"https://tech.davirian.live/"},"areaServed":"Salvador, BA","url":"https://tech.davirian.live/pacote-local/","offers":[{"@type":"Offer","name":"Essencial","price":"79","priceCurrency":"BRL","description":"R$ 79/mês + R$ 297 de setup único. Página ou cardápio digital, botão de WhatsApp, 2 plaquinhas NFC e 1 ajuste de manutenção por mês."},{"@type":"Offer","name":"Completo","price":"129","priceCurrency":"BRL","description":"R$ 129/mês + R$ 450 de setup único. Tudo do Essencial + bot de atendimento no WhatsApp e 6 plaquinhas NFC."},{"@type":"Offer","name":"Premium","price":"199","priceCurrency":"BRL","description":"R$ 199/mês + R$ 697 de setup único. Tudo do Completo + 12 plaquinhas NFC, 1 vídeo curto por mês e suporte prioritário."}]}
+</script>
 </head>
 <body>
 <header>
