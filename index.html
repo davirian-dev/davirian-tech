@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <!-- Google tag (gtag.js) - carregamento leve (idle/interacao) -->
   <script>
@@ -48,41 +48,7 @@
 
     <!-- Favicon -->
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        dark: {
-                            base: '#080B11',
-                            card: '#0F1420',
-                            border: '#1E2638',
-                            hover: '#182133'
-                        },
-                        tech: {
-                            blue: '#4F46E5',
-                            cyan: '#06B6D4',
-                            emerald: '#10B981'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        heading: ['Syne', 'sans-serif']
-                    }
-                }
-            }
-        };
-    </script>
+    <!-- 26/12/2026: Tailwind CDN, Lucide e Google Fonts removidos (0 classes Tailwind, 0 icones Lucide, fonte do corpo e system-ui). CSS proprio abaixo. -->
     <style>
         body {
             background-color: #080B11;
@@ -506,10 +472,10 @@ html{scroll-padding-bottom:96px}
       <ul><li>Telas 1080p leves pra OBS</li><li>Overlays e alertas</li><li>Guia de marca</li></ul>
     </div>
     <div class="bcell glass wide">
-      <div class="ico">🏪</div><h3>Pacote Negócio Local (Site + Bot + NFC)</h3>
-      <p>Pra lanchonete, barbearia, clínica, loja e serviço de bairro: página ou cardápio digital, bot de atendimento 24/7 no WhatsApp, plaquinhas NFC (Google Avaliações, Instagram e Pix) e manutenção mensal.</p>
-      <ul><li>Site ou cardápio digital rápido</li><li>Bot WhatsApp 24/7 + Plaquinhas NFC</li><li>Setup fechado + manutenção sem fidelidade</li></ul>
-      <div class="from">a partir de R$ 297 + R$ 79/mês · <a href="/pacote-local/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ver planos completos →</a></div>
+      <div class="ico">🏪</div><h3>Pacote Negócio Local (Site/Cardápio + NFC; bot no Completo)</h3>
+      <p>Pra lanchonete, barbearia, clínica, loja e serviço de bairro: página ou cardápio digital, plaquinhas NFC (Google Avaliações, Instagram e Pix) e manutenção mensal. Bot de atendimento 24/7 no WhatsApp entra a partir do plano Completo.</p>
+      <ul><li>Site ou cardápio digital rápido + Plaquinhas NFC</li><li>Bot WhatsApp 24/7 a partir do Completo (R$ 450 + R$ 129/mês)</li><li>Setup fechado + mensalidade sem fidelidade</li></ul>
+      <div class="from">Essencial a partir de R$ 297 + R$ 79/mês (sem bot) · <a href="/pacote-local/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ver planos completos →</a></div>
     </div>
     <div class="bcell glass wide">
       <div class="ico">🛍️</div><h3>Estrutura de Achadinhos &amp; Afiliados</h3>
@@ -542,7 +508,7 @@ html{scroll-padding-bottom:96px}
       <span class="mod"><b>Pacote de Edição de Vídeos (Cortes Virais)</b><small>Shorts/Reels com legendas dinâmicas via IA e ganchos de alta retenção</small></span>
       <span class="price">+ R$ 150</span></label>
     <label><input type="checkbox" id="mod-local" onchange="calc()">
-      <span class="mod"><b>Pacote Negócio Local (Site/Cardápio + Bot + NFC)</b><small>Estrutura completa para comércio local + manutenção opcional de R$ 79/mês</small></span>
+      <span class="mod"><b>Pacote Negócio Local Essencial (Site/Cardápio + NFC, sem bot)</b><small>Setup do Essencial; mensalidade obrigatória de R$ 79/mês (hospedagem + manutenção). Bot só no Completo: R$ 450 + R$ 129/mês</small></span>
       <span class="price">+ R$ 297</span></label>
 
     <div class="sim-total">
@@ -578,7 +544,7 @@ html{scroll-padding-bottom:96px}
 
 <footer class="wrap">
   <span>© Davi Rian · Salvador/BA · ADS UNIASSELVI</span>
-  <span><a href="/pacote-local/">Pacote Local</a> · <a href="https://davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
+  <span><a href="/pacote-local/">Pacote Local</a> · <a href="/prompts/">Prompts</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos</a> · <a href="https://davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech">Comunidade</a> · <a href="https://loja.davirian.live/">FutStore</a> · <a href="https://bot.davirian.live/?utm_source=tech&utm_medium=cross_link&utm_campaign=ecossistema_tech">Bot</a> · <a href="https://bolanarede.davirian.live/">Bola na Rede</a></span>
 </footer>
 
 <div class="cta-bar">
@@ -591,7 +557,7 @@ var MODS=[
  {id:'mod-bot',nome:'Bot WhatsApp/Telegram (Vendas & Grupos)',preco:197},
  {id:'mod-checkout',nome:'Cobrança Pix Assistida (Pix manual combinado no WhatsApp)',preco:147},
  {id:'mod-cortes',nome:'Pacote de Edição de Vídeos (Cortes Virais)',preco:150},
- {id:'mod-local',nome:'Pacote Negócio Local (Site/Cardápio + Bot + NFC + R$ 79/mês opcional)',preco:297}
+ {id:'mod-local',nome:'Pacote Negócio Local Essencial (Site/Cardápio + NFC, sem bot; setup R$ 297 + mensalidade obrigatória R$ 79/mês)',preco:297}
 ];
 function calc(){
   var total=0;
