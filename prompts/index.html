@@ -10,7 +10,7 @@ gtag('js',new Date());gtag('config','GTM-WW9ZW6DM');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Prompts prontos em português | Davi Rian Tech</title>
-<meta name="description" content="47 prompts e modelos prontos pra copiar (+ 3 modelos CapCut em breve): UGC e vídeo, WhatsApp e bot, negócio local, criador, futebol e gamer e tech. Testados nos projetos do Davi Rian, com prova real e sem promessa inventada.">
+<meta name="description" content="54 prompts e modelos prontos pra copiar (+ 3 modelos CapCut em breve): foto realista, estilos visuais, vídeo, UGC, WhatsApp e bot, negócio local, criador, futebol e gamer e tech — com prévias reais geradas pelos próprios prompts.">
 <link rel="canonical" href="https://tech.davirian.live/prompts/">
 <link rel="icon" type="image/png" sizes="32x32" href="https://tech.davirian.live/assets/favicon-32x32.png">
 <meta property="og:type" content="website">
@@ -37,7 +37,7 @@ nav{position:sticky;top:0;z-index:10;padding:12px 18px}
 .tools{position:sticky;top:74px;z-index:9;background:rgba(10,17,40,.88);backdrop-filter:blur(12px);padding:14px 0 10px;margin-top:18px}
 .search{width:100%;padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font-size:1rem;font-family:inherit}
 .search:focus{outline:2px solid var(--acc);outline-offset:2px}
-.chips{max-width:100%;display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chips{max-width:100%;display:flex;flex-wrap:wrap;gap:8px;padding:12px 2px 4px}
 .chip{flex:none;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.93rem}
 .chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 .count{color:var(--mut);font-size:.92rem;margin:14px 0 0}
@@ -81,17 +81,73 @@ footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--mut)
 
 <header class="hero wrap">
 <h1>Prompts prontos<br>pra copiar e usar</h1>
-<p>47 prompts e modelos prontos pra copiar (+ 3 modelos CapCut em breve) em português pros teus projetos de verdade: vídeo, WhatsApp, negócio local, criador, futebol e gamer e tech. Sem promessa inventada — o que foi testado aqui está marcado, o resto é modelo pra você adaptar.</p>
+<p>54 prompts e modelos prontos pra copiar (+ 3 modelos CapCut em breve) em português pros teus projetos de verdade: foto realista, estilos visuais, vídeo, WhatsApp, negócio local, criador, FutGamer e tech. Sem promessa inventada — os prompts com prévia visual mostram o resultado real gerado por eles.</p>
 <div class="how"><span><b>1</b> escolha o prompt</span><span><b>2</b> copie</span><span><b>3</b> troque o que está entre [colchetes]</span></div>
 </header>
 
 <main class="wrap">
 <div class="tools">
-<input class="search" id="search" type="search" placeholder="Buscar prompt: bot, capa, cardápio, FPS..." aria-label="Buscar prompt">
-<div class="chips" id="chips"><button class="chip on" type="button" data-filter="all">Todos</button><button class="chip" type="button" data-filter="foto">Foto</button><button class="chip" type="button" data-filter="video">Vídeo</button><button class="chip" type="button" data-filter="edicao">Edição</button><button class="chip" type="button" data-filter="capcut">CapCut</button><button class="chip" type="button" data-filter="negocio">Negócio local</button></div>
+<input class="search" id="search" type="search" placeholder="Buscar prompt: retrato, produto, neo-noir, 35mm, vídeo, bot..." aria-label="Buscar prompt">
+<div class="chips" id="chips"><button class="chip on" type="button" data-filter="all">Todos</button><button class="chip" type="button" data-filter="foto">Foto</button><button class="chip" type="button" data-filter="estilos">Estilos</button><button class="chip" type="button" data-filter="video">Vídeo</button><button class="chip" type="button" data-filter="edicao">Edição</button><button class="chip" type="button" data-filter="capcut">CapCut</button><button class="chip" type="button" data-filter="negocio">Negócio local</button></div>
 </div>
 <p class="count" id="count"></p>
 <div class="grid" id="grid">
+<article class="card" data-tab="foto" data-cat="ugc" data-search="retrato editorial fotorrealista luz natural 85mm pele real foto estilo">
+  <div class="card-top"><span class="tag">Foto • retrato</span><span class="status testado">Prévia real</span></div>
+  <h3>Retrato editorial com luz natural (85mm)</h3>
+  <p class="serve">Retrato fotorrealista sem pele de plástico — ideal pra perfil, marca pessoal e editorial.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-retrato-editorial.webp" alt="Prévia real gerada com o prompt de retrato editorial 85mm" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> luz lateral natural, textura real de pele e profundidade 85mm f/1.8.</figcaption></figure>
+  <pre class="prompt" id="p51">Retrato editorial fotorrealista de [PESSOA / PROFISSÃO] em [CENÁRIO COM MADEIRA OU AMBIENTE REAL], luz natural vindo de uma janela lateral esquerda, lente 85mm f/1.8 com fundo suavemente desfocado, textura autêntica de pele com poros sutis, expressão espontânea e natural, color grading quente terroso, granulação leve de filme 35mm. Sem pele plastificada, sem texto na imagem, sem marca d'água.</pre>
+  <button class="copy" type="button" data-copy="p51" data-title="Retrato editorial com luz natural (85mm)">Copiar prompt</button>
+</article>
+<article class="card" data-tab="foto" data-cat="local" data-search="foto comercial produto comida cardápio delivery estúdio macro burger">
+  <div class="card-top"><span class="tag">Foto • produto &amp; food</span><span class="status testado">Prévia real</span></div>
+  <h3>Foto comercial de produto / cardápio (Macro)</h3>
+  <p class="serve">Lanchonete, e-commerce ou catálogo que precisa de foto de estúdio sem cara de IA.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-produto-burger.webp" alt="Prévia real gerada com o prompt de foto comercial de produto" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> iluminação lateral dramática, textura macro real e fundo escuro limpo.</figcaption></figure>
+  <pre class="prompt" id="p52">Fotografia comercial de produto de [SEU PRODUTO OU PRATO] apoiado em [SUPERFÍCIE: ARDÓSIA ESCURA / MADEIRA RÚSTICA], vapor sutil ou detalhe fresco natural, iluminação lateral dramática (rim light) com brilho quente, fundo de ambiente escuro suavemente desfocado, lente macro 100mm, textura nítida e apetitosa. Sem texto, sem logotipo inventado, sem marca d'água.</pre>
+  <button class="copy" type="button" data-copy="p52" data-title="Foto comercial de produto / cardápio (Macro)">Copiar prompt</button>
+</article>
+<article class="card" data-tab="estilos" data-cat="criador" data-search="estilo cinematográfico neo-noir noite chuva rua reflexo salvador cyberpunk">
+  <div class="card-top"><span class="tag">Estilos • cinema</span><span class="status testado">Prévia real</span></div>
+  <h3>Estilo Cinematográfico Neo-Noir (Chuva Noturna)</h3>
+  <p class="serve">Cenas noturnas com atmosfera de cinema, reflexo no chão molhado e luz âmbar + ciano.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-estilo-neonoir.webp" alt="Prévia real gerada com o prompt estilo Neo-Noir noturno" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> paralelepípedos molhados refletindo luz âmbar e letreiros ciano em lente anamórfica 35mm.</figcaption></figure>
+  <pre class="prompt" id="p53">Fotografia cinematográfica neo-noir noturna em [LOCAL / RUA HISTÓRICA] após chuva forte, chão molhado refletindo postes de luz âmbar quente e letreiros frios em ciano, silhueta solitária de [SUJEITO] caminhando ao fundo com névoa atmosférica leve, lente anamórfica de cinema 35mm, sombras profundas e iluminação realista. Sem texto legível, sem marca d'água.</pre>
+  <button class="copy" type="button" data-copy="p53" data-title="Estilo Cinematográfico Neo-Noir (Chuva Noturna)">Copiar prompt</button>
+</article>
+<article class="card" data-tab="estilos" data-cat="tech" data-search="estilo miniatura 3d isométrica diorama setup quarto colecionável clay">
+  <div class="card-top"><span class="tag">Estilos • 3D isométrico</span><span class="status testado">Prévia real</span></div>
+  <h3>Diorama 3D Isométrico (Estilo Miniatura)</h3>
+  <p class="serve">Ilustração 3D limpa de quarto, setup, loja ou negócio pra capa, post ou site.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-estilo-isometrico3d.webp" alt="Prévia real gerada com o prompt de diorama 3D isométrico" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> corte isométrico 3D com materiais foscos estilo clay e iluminação quente.</figcaption></figure>
+  <pre class="prompt" id="p54">Diorama 3D isométrico ultra detalhado em corte de cubo de [SEU AMBIENTE: SETUP DEV / BARBEARIA / CAFETERIA], contendo [3 A 5 OBJETOS PRINCIPAIS], materiais PBR foscos estilo argila suave (clay), iluminação quente com oclusão ambiente realista, isolado sobre fundo azul-marinho escuro limpo. Sem texto legível, sem marca d'água.</pre>
+  <button class="copy" type="button" data-copy="p54" data-title="Diorama 3D Isométrico (Estilo Miniatura)">Copiar prompt</button>
+</article>
+<article class="card" data-tab="estilos" data-cat="criador" data-search="estilo filme analógico 35mm kodak portra vintage nostálgico natural">
+  <div class="card-top"><span class="tag">Estilos • analógico 35mm</span><span class="status testado">Prévia real</span></div>
+  <h3>Estilo Filme Analógico 35mm (Kodak Portra)</h3>
+  <p class="serve">Look nostálgico dos anos 90 com grão orgânico e luz de fim de tarde, zero filtro artificial.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-estilo-filme35mm.webp" alt="Prévia real gerada com o prompt estilo filme 35mm Kodak Portra" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> tons quentes de fim de tarde, flare natural e grão orgânico de película.</figcaption></figure>
+  <pre class="prompt" id="p55">Fotografia analógica autêntica dos anos 90 clicada em filme 35mm Kodak Portra 400 de [CENA / PESSOAS] em [LOCAL EXTERNO] no fim da tarde, luz dourada quente com lens flare natural suave, granulação orgânica de película, enquadramento espontâneo real, textura natural de pele. Sem cara de filtro digital, sem texto, sem marca d'água.</pre>
+  <button class="copy" type="button" data-copy="p55" data-title="Estilo Filme Analógico 35mm (Kodak Portra)">Copiar prompt</button>
+</article>
+<article class="card" data-tab="video" data-cat="futgamer" data-search="keyframe vídeo cinematográfico ação esporte futebol freestyle golden hour kling veo">
+  <div class="card-top"><span class="tag">Vídeo • keyframe ação</span><span class="status testado">Prévia real</span></div>
+  <h3>Keyframe de Vídeo de Ação (Para Kling / Veo / Runway)</h3>
+  <p class="serve">Gere o primeiro quadro exato antes de animar — o vídeo sai com muito menos erro.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-video-freestyle.webp" alt="Prévia real gerada com o prompt de keyframe de vídeo esportivo" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> ângulo baixo aberto pronto para animar câmera subindo em câmera lenta.</figcaption></figure>
+  <pre class="prompt" id="p56">Keyframe inicial cinematográfico para vídeo vertical de [ESPORTE OU AÇÃO]: plano aberto em ângulo baixo de [SUJEITO] executando [GESTO / MOVIMENTO] em [CENÁRIO ABERTO] durante a hora dourada, fundo com bokeh suave, visual de película Kodak Vision3 500T, composição pronta para movimento suave de câmera. Sem texto, sem marca d'água. Depois anime com: "câmera sobe devagar em slow motion mantendo foco no objeto principal, sem distorcer mãos nem rosto".</pre>
+  <button class="copy" type="button" data-copy="p56" data-title="Keyframe de Vídeo de Ação (Para Kling / Veo / Runway)">Copiar prompt</button>
+</article>
+<article class="card" data-tab="video" data-cat="ugc" data-search="keyframe ugc produto na mão vídeo curto celular anúncio realista">
+  <div class="card-top"><span class="tag">Vídeo • keyframe UGC</span><span class="status testado">Prévia real</span></div>
+  <h3>Keyframe UGC Produto na Mão (Celular Natural)</h3>
+  <p class="serve">Cena inicial natural de celular pra anúncio curto que não parece comercial engessado.</p>
+  <figure class="proof"><img src="../assets/prompts/previa-video-ugc-mao.webp" alt="Prévia real gerada com o prompt de keyframe UGC produto na mão" loading="lazy" decoding="async"><figcaption><b>Prévia real gerada com este prompt:</b> close natural de celular com luz de manhã e produto liso pronto pro corte.</figcaption></figure>
+  <pre class="prompt" id="p57">Keyframe inicial de vídeo UGC gravado em smartphone: plano fechado de uma mão natural segurando [SEU PRODUTO SEM TEXTO] perto de [BANCADA / MESA REAL], luz natural da manhã entrando pela janela, leve sensação de câmera na mão, reflexos reais, fundo doméstico limpo e desfocado. Sem texto, sem logo inventado, sem marca d'água. Depois anime com: "mão gira levemente o produto por 4 segundos mostrando acabamento, luz constante".</pre>
+  <button class="copy" type="button" data-copy="p57" data-title="Keyframe UGC Produto na Mão (Celular Natural)">Copiar prompt</button>
+</article>
 <article class="card" data-tab="video" data-cat="ugc" data-search="ugc talking head de produto próprio quem vende produto/serviço próprio e quer anúncio curto honesto. ugc e vídeo">
   <div class="card-top"><span class="tag">UGC e vídeo</span><span class="status testado">Testado aqui</span></div>
   <h3>UGC talking head de produto próprio</h3>
@@ -723,13 +779,14 @@ function apply(){
   cards.forEach(function(card){
     var pronto=!card.querySelector('button.copy[disabled]');
     if(pronto)prontos++;
-    var ok=(filter==='all'||card.dataset.tab===filter)&&(!q||norm(card.dataset.search).indexOf(q)>-1||norm(card.querySelector('.prompt').textContent).indexOf(q)>-1);
+    var promptEl=card.querySelector('.prompt');
+    var ok=(filter==='all'||card.dataset.tab===filter)&&(!q||norm(card.dataset.search).indexOf(q)>-1||(promptEl&&norm(promptEl.textContent).indexOf(q)>-1));
     card.style.display=ok?'':'none';if(ok)visible++;
   });
   count.textContent=visible+' de '+cards.length+' itens ('+prontos+' prontos pra copiar + '+(cards.length-prontos)+' em breve)';
   empty.hidden=visible>0;
   /* faixas por categoria do filtro; futgamer/tech aparecem na busca sem filtro de aba */
-  var bandMap={all:'whatsapp',foto:'ugc',video:'criador',edicao:'criador',capcut:'criador',negocio:'local'};
+  var bandMap={all:'whatsapp',foto:'ugc',estilos:'criador',video:'criador',edicao:'criador',capcut:'criador',negocio:'local'};
   var band=bandMap[filter];
   if(filter==='all'&&q){
     if(/futgamer|futebol|jogo|game/.test(q))band='futgamer';
