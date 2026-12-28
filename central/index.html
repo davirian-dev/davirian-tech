@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central Davirian — digita a palavra do vídeo e pega o guia</title>
+<meta name="description" content="Central de materiais do Davi Rian: cada vídeo e projeto tem guia com passo a passo e material pra baixar. IA, bot de WhatsApp, site pra negócio local e vídeo.">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://tech.davirian.live/central/">
+<link rel="icon" type="image/png" sizes="32x32" href="https://tech.davirian.live/assets/favicon-32x32.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.davirian.live/central/">
+<meta property="og:title" content="Central Davirian — digita a palavra do vídeo e pega o guia">
+<meta property="og:description" content="Cada vídeo e projeto do Davi Rian tem guia aqui: palavra do vídeo, material pra baixar e passo a passo. IA, bot de WhatsApp, negócio local e vídeo.">
+<meta property="og:image" content="https://tech.davirian.live/assets/og_preview_1200x630.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());gtag('config','GTM-WW9ZW6DM');
+(function(){var l=false;function load(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=GTM-WW9ZW6DM';document.head.appendChild(s);}['pointerdown','keydown','touchstart','scroll'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,2000);}})();
+function evento(nome,dados){try{gtag('event',nome,dados||{})}catch(e){}}
+</script>
+<style>
+:root{--am:#ffb020;--am2:#ff8a00;--preto:#11100c;--fundo:#161410;--card:#1e1b14;--linha:#3a3323;--txt:#f5efe2;--mut:#c9bda3;--verde:#2ee66b;--vermelho:#ff4b33;--azul:#35c4ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.px{font-family:"Courier New",ui-monospace,monospace;font-weight:900;letter-spacing:.02em;text-transform:uppercase}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 56px}
+/* topo amarelo pixel */
+.topo{background:linear-gradient(180deg,#ffc63d,var(--am) 55%,var(--am2));color:var(--preto);margin:0 -14px;padding:18px 18px 0;position:relative;overflow:hidden}
+.topo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 14px,rgba(0,0,0,.05) 14px 16px),repeating-linear-gradient(90deg,transparent 0 14px,rgba(0,0,0,.05) 14px 16px);pointer-events:none}
+.marca{display:flex;align-items:center;gap:9px;position:relative}
+.marca .d{width:38px;height:38px;background:var(--preto);color:var(--am);display:grid;place-items:center;font-size:21px;box-shadow:4px 4px 0 rgba(0,0,0,.35)}
+.marca b{font-size:16px}.marca span{display:block;font-size:12px;font-weight:600}
+h1{position:relative;font-size:clamp(44px,13vw,72px);line-height:.95;margin:16px 0 4px;text-shadow:4px 4px 0 #fff3d6}
+.chamada{position:relative;font-size:17px;font-weight:700;margin:0 0 16px}
+.busca{position:relative;display:flex;background:#fffaf0;border:4px solid var(--preto);box-shadow:6px 6px 0 var(--preto)}
+.busca input{flex:1;min-width:0;border:0;outline:0;background:none;padding:15px 14px;font-size:17px;color:var(--preto)}
+.busca button{border:0;background:var(--preto);color:var(--am);padding:0 18px;font-size:16px;cursor:pointer;min-height:52px}
+.atalhos{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+.atalho{background:none;border:0;cursor:pointer;color:var(--preto);padding:0;text-align:center}
+.atalho .kw{display:inline-block;background:var(--preto);color:#fff;padding:5px 10px;font-size:14px}
+.atalho .seta{display:grid;place-items:center;width:64px;height:64px;margin:8px auto 0;background:#fffaf0;border:4px solid var(--preto);box-shadow:4px 4px 0 var(--preto);font-size:38px;color:var(--vermelho);font-weight:900;line-height:1}
+.atalho:active .seta{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--preto)}
+.chao{position:relative;display:flex;align-items:flex-end;gap:14px;margin-top:10px}
+.chao svg{flex:none}.chao p{font-weight:700;font-size:14.5px;line-height:1.45;margin:0 0 14px;max-width:300px}
+.blocos{height:26px;margin:0 -18px;background:repeating-linear-gradient(90deg,#2a2118 0 44px,#1c150e 44px 48px);border-top:6px solid var(--vermelho)}
+/* abas */
+.abas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 6px}
+.aba{border:3px solid var(--linha);background:var(--card);color:var(--txt);padding:14px 8px;font-size:15px;cursor:pointer;min-height:52px}
+.aba.on{background:var(--am);color:var(--preto);border-color:var(--am)}
+h2{font-size:26px;margin:26px 0 4px}
+h2 .conta{color:var(--am);font-size:16px;margin-left:8px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:14.5px;line-height:1.5}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:430px){.grade{gap:11px}}
+.card{background:var(--card);border:3px solid var(--linha);color:inherit;text-align:left;padding:0;cursor:pointer;font:inherit;display:block;width:100%}
+.card:active{border-color:var(--am)}
+.capa{aspect-ratio:4/3.4;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;overflow:hidden}
+.capa .big{font-size:clamp(24px,7.5vw,38px);line-height:.95;color:#fff;text-shadow:3px 3px 0 rgba(0,0,0,.45)}
+.capa .mini{color:#fff;font-weight:700;font-size:13px;text-shadow:2px 2px 0 rgba(0,0,0,.5);margin-top:4px}
+.selo{position:absolute;top:0;right:0;padding:5px 10px;font-size:13px;color:var(--preto)}
+.selo.novo{background:var(--am)}.selo.aberto{background:var(--verde)}
+.c-ia{background:linear-gradient(160deg,#123a5c,#0b1e33 70%)}
+.c-bot{background:linear-gradient(160deg,#0d5c34,#07331d 70%)}
+.c-neg{background:linear-gradient(160deg,#7a3b00,#3d1e00 70%)}
+.c-vid{background:linear-gradient(160deg,#5c1a6e,#2c0d38 70%)}
+.capa::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 12px,rgba(255,255,255,.05) 12px 14px);pointer-events:none}
+.card .corpo{padding:11px 12px 13px}
+.card h3{margin:0 0 6px;font-size:16px;line-height:1.3}
+.card .kw{font-size:12.5px;color:var(--mut)}
+.card .kw b{background:#2c2618;color:var(--am);padding:2px 7px}
+.vazio{display:none;text-align:center;color:var(--mut);padding:30px 12px;line-height:1.6}
+.ver-todos{display:block;width:100%;margin:22px 0 0;background:#fffaf0;color:var(--preto);border:4px solid var(--preto);box-shadow:5px 5px 0 #000;padding:15px;font-size:16px;cursor:pointer;min-height:54px}
+/* guia */
+#guia{display:none}
+.voltar{background:none;border:0;color:var(--am);font-size:15px;font-weight:800;cursor:pointer;padding:18px 0 4px;min-height:48px}
+.guia-capa{aspect-ratio:16/8;margin-top:8px}
+.guia-capa .big{font-size:clamp(30px,9vw,48px)}
+#g-titulo{font-size:27px;line-height:1.15;margin:18px 0 8px}
+#g-desc{color:var(--mut);line-height:1.6;margin:0 0 18px;font-size:15.5px}
+.acoes{display:grid;gap:10px}
+.acoes a,.acoes button{display:block;text-align:center;padding:16px;font-size:16px;text-decoration:none;cursor:pointer;min-height:54px;border:3px solid var(--preto)}
+.btn-baixar{background:var(--am);color:var(--preto);box-shadow:4px 4px 0 #000}
+.btn-abrir{background:#2c2618;color:var(--txt);border-color:var(--linha)}
+.btn-yt{background:var(--vermelho);color:#fff;box-shadow:4px 4px 0 #000}
+.btn-mandar{background:transparent;color:var(--txt);border-color:var(--linha)}
+h3.sec{font-size:21px;margin:28px 0 10px}
+.antes,.passos{margin:0;padding-left:20px;line-height:1.65;color:#e8dfca;font-size:15px}
+.antes li,.passos li{margin-bottom:8px}
+.passos b{color:var(--am)}
+.cta{margin-top:34px;border:3px solid var(--linha);background:var(--card);padding:20px}
+.cta h3{margin:0 0 6px;font-size:20px}.cta p{margin:0 0 14px;color:var(--mut);line-height:1.55;font-size:14.5px}
+.cta a{display:block;text-align:center;background:var(--am);color:var(--preto);padding:15px;text-decoration:none;font-size:16px;min-height:52px}
+footer{color:#8a7c5f;font-size:12.5px;text-align:center;margin-top:30px;line-height:1.7}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div id="home">
+<section class="topo">
+  <div class="marca"><div class="d px">D</div><div><b class="px">Davirian Tech</b><span>Salvador/BA · ensino direto ao ponto</span></div></div>
+  <h1 class="px">Central</h1>
+  <p class="chamada">Digita a palavra do vídeo e pega o guia</p>
+  <form class="busca" id="f"><input id="q" type="search" placeholder="Ex.: prompts" autocomplete="off" aria-label="Palavra do vídeo"><button class="px" type="submit">Buscar</button></form>
+  <div class="atalhos" id="atalhos"></div>
+  <div class="chao">
+    <!-- personagem pixel próprio do Davi: alto, magro, óculos, tatuagem no braço -->
+    <svg width="104" height="143" viewBox="0 0 43 59" role="img" aria-label="Davi em pixel art" shape-rendering="crispEdges">
+      <rect x="13" y="2" width="17" height="6" fill="#1a120b"/><rect x="11" y="6" width="21" height="5" fill="#1a120b"/>
+      <rect x="13" y="10" width="17" height="13" fill="#b97a4e"/>
+      <rect x="14" y="14" width="6" height="5" fill="none" stroke="#111" stroke-width="2"/><rect x="23" y="14" width="6" height="5" fill="none" stroke="#111" stroke-width="2"/><rect x="20" y="15" width="3" height="2" fill="#111"/>
+      <rect x="16" y="16" width="2" height="2" fill="#111"/><rect x="25" y="16" width="2" height="2" fill="#111"/>
+      <rect x="19" y="21" width="6" height="2" fill="#7a4a28"/>
+      <rect x="12" y="24" width="19" height="15" fill="#1c1c22"/><rect x="19" y="24" width="5" height="4" fill="#b97a4e"/>
+      <rect x="7" y="25" width="5" height="14" fill="#1c1c22"/><rect x="31" y="25" width="5" height="9" fill="#1c1c22"/>
+      <rect x="31" y="34" width="5" height="7" fill="#b97a4e"/><rect x="32" y="35" width="3" height="4" fill="#2e4a5c"/>
+      <rect x="7" y="39" width="5" height="4" fill="#b97a4e"/><rect x="31" y="41" width="5" height="3" fill="#b97a4e"/>
+      <rect x="13" y="39" width="7" height="15" fill="#e8e2d2"/><rect x="23" y="39" width="7" height="15" fill="#d9d1bc"/>
+      <rect x="12" y="54" width="9" height="4" fill="#ff4b33"/><rect x="22" y="54" width="9" height="4" fill="#ff4b33"/>
+    </svg>
+    <p>Tudo que eu faço tem tutorial aqui: vídeo no YouTube, material pra baixar e passo a passo pra tu fazeres junto.</p>
+  </div>
+  <div class="blocos"></div>
+</section>
+
+<div class="abas" role="tablist">
+  <button class="aba px on" data-aba="novos" role="tab">Acabou de chegar</button>
+  <button class="aba px" data-aba="gratis" role="tab">Ferramentas grátis</button>
+</div>
+
+<div id="secoes"></div>
+<div class="vazio" id="vazio">Nada com essa palavra ainda.<br>Confere a palavra que eu falei no vídeo ou toca numa aba aí em cima.</div>
+<button class="ver-todos px" id="ver-todos">Ver todos os guias</button>
+
+<div class="cta"><h3 class="px">Quer isso no teu negócio?</h3>
+<p>Site, cardápio e bot de WhatsApp montados e testados no celular, do jeito que eu ensino nos vídeos.</p>
+<a class="px" id="cta-pacote" href="https://tech.davirian.live/pacote-local/">Ver o Pacote Local</a></div>
+<footer>Davirian Tech · Salvador/BA<br>Guia novo a cada vídeo e projeto. Palavra nova em cada um.</footer>
+</div>
+
+<article id="guia" aria-live="polite">
+  <button class="voltar" id="voltar">← Voltar pra central</button>
+  <div class="capa guia-capa" id="g-capa"><span class="selo novo px" id="g-selo">Novo</span><div class="big px" id="g-big"></div><div class="mini" id="g-mini"></div></div>
+  <h2 id="g-titulo" class="px" style="font-size:27px"></h2>
+  <p id="g-desc"></p>
+  <div class="acoes">
+    <button class="btn-baixar px" id="g-baixar">Baixar o passo a passo</button>
+    <a class="btn-abrir px" id="g-abrir" href="#" target="_blank" rel="noopener">Abrir o material</a>
+    <a class="btn-yt px" id="g-yt" href="#" target="_blank" rel="noopener" style="display:none">Ver o vídeo no YouTube</a>
+    <button class="btn-mandar px" id="g-mandar">Mandar pra alguém</button>
+  </div>
+  <h3 class="sec px">Antes de começar</h3>
+  <ul class="antes" id="g-antes"></ul>
+  <h3 class="sec px">Passo a passo</h3>
+  <ol class="passos" id="g-passos"></ol>
+  <footer>Palavra do vídeo: <b id="g-kw"></b> · Central Davirian</footer>
+</article>
+</div>
+
+<script>
+/* GUIAS — estrutura pra crescer: guia novo = 1 objeto aqui.
+   palavra = o que ele fala no vídeo · material = página real no ar
+   yt = link do vídeo do tema (vazio até o vídeo sair, botão some) */
+const GUIAS=[
+{id:"prompts",palavra:"prompts",cat:"IA e prompts",classe:"c-ia",selo:"Novo",novo:true,gratis:true,
+ capa:"PROMPTS",mini:"67 prontos em português",
+ titulo:"PROMPTS: copia, troca o colchete e usa",
+ desc:"67 prompts prontos em português, com prévia real de foto, produto, vídeo e anúncio sem cara de IA.",
+ material:"https://tech.davirian.live/prompts",yt:"",
+ antes:["Um celular ou computador com navegador.","Conta grátis numa IA de imagem ou texto — o guia marca qual prompt serve pra qual."],
+ passos:["Abre o material e filtra pelo tipo: foto, produto, vídeo ou anúncio.","Escolhe o prompt e copia inteiro.","Troca só o trecho entre [colchetes] pelo teu assunto.","Cola na IA e gera. Ficou estranho? Ajusta o colchete, não o prompt todo."]},
+{id:"bot",palavra:"bot",cat:"Bot de WhatsApp",classe:"c-bot",selo:"Aberto",novo:true,gratis:false,
+ capa:"RIAN BOT",mini:"314 comandos no grupo",
+ titulo:"BOT: 314 comandos pro teu grupo de WhatsApp",
+ desc:"Menu, figurinha, boas-vindas, anti-spam, jogos e IA na resenha. Teste de 3 dias pra ver rodando no teu grupo antes de pagar.",
+ material:"https://bot.davirian.live/alugar",yt:"",
+ antes:["Um grupo de WhatsApp onde tu és admin.","O bot roda num número dele, nunca no teu número pessoal."],
+ passos:["Abre a página e escolhe o plano pelo tamanho do grupo.","Ativa o teste de 3 dias.","Adiciona o bot no grupo e promove a admin.","Manda !menu no grupo e testa os comandos com a galera."]},
+{id:"cardapio",palavra:"cardápio",cat:"Negócio local",classe:"c-neg",selo:"Aberto",novo:false,gratis:false,
+ capa:"CARDÁPIO",mini:"site + bot pro comércio",
+ titulo:"CARDÁPIO: site leve que vende pelo WhatsApp",
+ desc:"Página que abre rápido no celular fraco, botão direto pro WhatsApp e manutenção mensal. Pra lanchonete, barbearia, loja e serviço da rua.",
+ material:"https://tech.davirian.live/pacote-local/",yt:"",
+ antes:["Nome do negócio, horário e WhatsApp de atendimento.","Foto real do produto ou do lugar — foto inventada não vende."],
+ passos:["Abre a página do Pacote Local e vê os planos.","Escolhe pelo tamanho do negócio: essencial, completo ou premium.","Manda os dados e as fotos reais.","Confere a prévia no teu celular antes de ir pro ar."]},
+{id:"skills",palavra:"skills",cat:"IA e prompts",classe:"c-ia",selo:"Aberto",novo:false,gratis:true,
+ capa:"SKILLS",mini:"IA trabalhando direito",
+ titulo:"SKILLS: o jeito de organizar a IA pra ela não travar",
+ desc:"16 skills e o guia que eu uso pra IA trabalhar direito nos projetos: regra escrita, passo a passo e revisão antes de entregar.",
+ material:"https://tech.davirian.live/prompts",yt:"",
+ antes:["Usar alguma IA de texto no dia a dia: Claude, ChatGPT ou Gemini.","Um projeto real pra testar — skill sem uso vira enfeite."],
+ passos:["Abre o material e escolhe a skill do teu tipo de tarefa.","Cola a skill na conversa ou no projeto da IA.","Pede a tarefa do jeito que o guia mostra.","Confere o resultado antes de usar — IA erra, quem assina és tu."]},
+{id:"arcade",palavra:"arcade",cat:"Vídeo e jogos",classe:"c-vid",selo:"Aberto",novo:false,gratis:true,
+ capa:"ARCADE",mini:"joga sem instalar",
+ titulo:"ARCADE: minijogo no navegador, sem instalar nada",
+ desc:"Cobrinha, pulo e memória direto no celular, com recorde e compartilhar no WhatsApp. O mesmo arcade que roda dentro do bot.",
+ material:"https://bot.davirian.live/arcade/",yt:"",
+ antes:["Só o celular e o navegador. Nada pra instalar."],
+ passos:["Abre o arcade e escolhe o jogo.","Joga com um dedo, sessão curta.","Bateu recorde? Compartilha no WhatsApp e desafia a galera."]}
+];
+const $=s=>document.querySelector(s);
+let aba="novos",busca="";
+function card(g){return `<button class="card" data-id="${g.id}">
+ <span class="capa ${g.classe}" style="display:flex"><span class="selo ${g.selo==="Novo"?"novo":"aberto"} px">${g.selo}</span>
+ <span class="big px">${g.capa}</span><span class="mini">${g.mini}</span></span>
+ <span class="corpo" style="display:block"><h3>${g.titulo}</h3>
+ <span class="kw">palavra do vídeo: <b>${g.palavra}</b></span></span></button>`}
+function render(){
+ const termo=busca.trim().toLowerCase();
+ let lista=GUIAS.filter(g=>(!termo||g.palavra.includes(termo)||g.titulo.toLowerCase().includes(termo)||g.cat.toLowerCase().includes(termo)));
+ if(!termo)lista=lista.filter(g=>aba==="novos"?g.novo:g.gratis);
+ if(termo){const cats=[...new Set(lista.map(g=>g.cat))];
+  $("#secoes").innerHTML=cats.map(c=>{const gs=lista.filter(g=>g.cat===c);
+   return `<h2 class="px">${c}<span class="conta">${gs.length} ${gs.length===1?"guia":"guias"}</span></h2>
+   <div class="grade">${gs.map(card).join("")}</div>`}).join("");
+ }else{const nome=aba==="novos"?"Acabou de chegar":"Ferramentas grátis";
+  $("#secoes").innerHTML=`<h2 class="px">${nome}<span class="conta">${lista.length} ${lista.length===1?"guia":"guias"}</span></h2>
+  <div class="grade">${lista.map(card).join("")}</div>`}
+ $("#vazio").style.display=lista.length?"none":"block";
+ document.querySelectorAll(".card").forEach(el=>el.onclick=()=>abreGuia(el.dataset.id));
+}
+$("#atalhos").innerHTML=GUIAS.slice(0,3).map(g=>
+ `<button class="atalho" data-kw="${g.palavra}"><span class="kw px">${g.palavra}</span><span class="seta">↓</span></button>`).join("");
+document.querySelectorAll(".atalho").forEach(b=>b.onclick=()=>{const g=GUIAS.find(x=>x.palavra===b.dataset.kw);abreGuia(g.id)});
+document.querySelectorAll(".aba").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll(".aba").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+ aba=b.dataset.aba;busca="";$("#q").value="";render()});
+$("#f").addEventListener("submit",e=>{e.preventDefault();busca=$("#q").value;evento("central_busca",{palavra:busca.trim().toLowerCase()});render();
+ $("#secoes").scrollIntoView({behavior:"smooth"})});
+$("#q").addEventListener("input",e=>{busca=e.target.value;render()});
+$("#ver-todos").onclick=()=>{busca="";$("#q").value="";
+ const cats=[...new Set(GUIAS.map(g=>g.cat))];
+ $("#secoes").innerHTML=cats.map(c=>{const gs=GUIAS.filter(g=>g.cat===c);
+  return `<h2 class="px">${c}<span class="conta">${gs.length} ${gs.length===1?"guia":"guias"}</span></h2>
+  <div class="grade">${gs.map(card).join("")}</div>`}).join("");
+ $("#vazio").style.display="none";
+ document.querySelectorAll(".card").forEach(el=>el.onclick=()=>abreGuia(el.dataset.id));
+ $("#secoes").scrollIntoView({behavior:"smooth"})};
+let atual=null;
+function abreGuia(id){const g=GUIAS.find(x=>x.id===id);if(!g)return;atual=g;evento("central_abriu_guia",{guia:g.id,palavra:g.palavra});
+ $("#home").style.display="none";$("#guia").style.display="block";window.scrollTo(0,0);
+ $("#g-capa").className="capa guia-capa "+g.classe;
+ $("#g-selo").textContent=g.selo;$("#g-selo").className="selo px "+(g.selo==="Novo"?"novo":"aberto");
+ $("#g-big").textContent=g.capa;$("#g-mini").textContent=g.mini;
+ $("#g-titulo").textContent=g.titulo;$("#g-desc").textContent=g.desc;
+ $("#g-abrir").href=g.material;
+ const yt=$("#g-yt");yt.style.display=g.yt?"block":"none";if(g.yt)yt.href=g.yt;
+ $("#g-antes").innerHTML=g.antes.map(a=>`<li>${a}</li>`).join("");
+ $("#g-passos").innerHTML=g.passos.map(p=>`<li>${p}</li>`).join("");
+ $("#g-kw").textContent=g.palavra;
+ history.replaceState(null,"","#"+g.palavra)}
+$("#voltar").onclick=()=>{$("#guia").style.display="none";$("#home").style.display="block";
+ history.replaceState(null,"","#");window.scrollTo(0,0)};
+$("#g-baixar").onclick=()=>{if(!atual)return;evento("central_baixou",{guia:atual.id});
+ const txt=`${atual.titulo}\nCentral Davirian — palavra do vídeo: ${atual.palavra}\n\nANTES DE COMEÇAR\n${atual.antes.map(a=>"- "+a).join("\n")}\n\nPASSO A PASSO\n${atual.passos.map((p,i)=>`${i+1}. ${p}`).join("\n")}\n\nMaterial: ${atual.material}\n`;
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain;charset=utf-8"}));
+ a.download="guia-"+atual.id+"-davirian.txt";a.click();URL.revokeObjectURL(a.href)};
+$("#g-mandar").onclick=async()=>{if(!atual)return;
+ const dados={title:atual.titulo,text:`${atual.titulo} — guia na Central Davirian, palavra do vídeo: ${atual.palavra}`,url:"https://tech.davirian.live/central/#"+atual.palavra};
+ if(navigator.share){try{await navigator.share(dados)}catch(e){}}
+ else window.open("https://wa.me/?text="+encodeURIComponent(dados.text+" "+dados.url),"_blank")};
+document.querySelector("#cta-pacote").addEventListener("click",()=>evento("central_cta",{destino:"pacote-local"}));
+$("#g-abrir").addEventListener("click",()=>{if(atual)evento("central_abriu_material",{guia:atual.id})});
+render();
+const hash=decodeURIComponent(location.hash.slice(1));
+const porHash=GUIAS.find(g=>g.palavra===hash||g.id===hash);
+if(porHash)abreGuia(porHash.id);
+</script>
+</body>
+</html>
