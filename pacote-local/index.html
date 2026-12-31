@@ -33,7 +33,7 @@
   header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
   .marca{font-weight:800;font-size:1.05rem}
   .marca span{color:var(--verde)}
-  .topo-cta{background:var(--verde);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:.95rem;white-space:nowrap}
+  .topo-cta{display:inline-flex;align-items:center;min-height:44px;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:.95rem;white-space:nowrap}
   .hero{padding-top:52px;padding-bottom:40px}
   .selo{display:inline-block;border:1px solid var(--verde);color:var(--verde-escuro);border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:18px}
   h1{font-size:clamp(2rem,6.2vw,3.4rem);max-width:15ch}
@@ -80,14 +80,14 @@
   .prova .numeros b{display:block;font-size:1.7rem;color:#fff;font-family:Georgia,serif}
   .prova .numeros span{font-size:.9rem;color:#cfd8cc}
   details{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:18px 20px;margin-bottom:12px}
-  summary{font-weight:700;cursor:pointer;font-size:1.02rem}
+  summary{display:flex;align-items:center;min-height:44px;font-weight:700;cursor:pointer;font-size:1.02rem}
   details p{color:var(--suave);margin-top:10px}
   .final{text-align:center;padding-top:56px;padding-bottom:56px}
   .final h2{max-width:22ch;margin:0 auto 14px}
   .final p{color:var(--suave);max-width:52ch;margin:0 auto 26px}
   footer{border-top:1px solid var(--linha);padding:26px 0 90px;color:var(--suave);font-size:.92rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
-  footer a{color:var(--verde-escuro)}
+  footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--verde-escuro)}
   .fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:10;transform:translateY(140%);transition:transform .25s ease}
   .fixo.visivel{transform:none}
   @media(prefers-reduced-motion:reduce){.fixo{transition:none}}
@@ -306,7 +306,7 @@
         <div class="form-embed">
           <iframe id="form-lead" sandbox="allow-scripts allow-forms allow-same-origin allow-popups" title="Formulário do diagnóstico grátis do Pacote Negócio Local" src="https://docs.google.com/forms/d/e/1FAIpQLSfC7aN2znVtZ9xkSPnzIS7Xao2yWxZcuN64aKzcFHB_0l6iRA/viewform?embedded=true" loading="lazy">Carregando o formulário…</iframe>
         </div>
-        <p class="nota">Não carregou? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfC7aN2znVtZ9xkSPnzIS7Xao2yWxZcuN64aKzcFHB_0l6iRA/viewform" rel="noopener">Abre o formulário em outra aba</a> ou chama direto no WhatsApp.</p>
+        <p class="nota">Não carregou? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfC7aN2znVtZ9xkSPnzIS7Xao2yWxZcuN64aKzcFHB_0l6iRA/viewform" target="_blank" rel="noopener noreferrer">Abre o formulário em outra aba</a> ou chama direto no WhatsApp.</p>
       </div>
     </div>
   </section>
