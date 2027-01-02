@@ -201,8 +201,9 @@ function card(g){return `<button class="card" data-id="${g.id}">
  <span class="corpo" style="display:block"><h3>${g.titulo}</h3>
  <span class="kw">palavra do vídeo: <b>${g.palavra}</b></span></span></button>`}
 function render(){
- const termo=busca.trim().toLowerCase();
- let lista=GUIAS.filter(g=>(!termo||g.palavra.includes(termo)||g.titulo.toLowerCase().includes(termo)||g.cat.toLowerCase().includes(termo)));
+ const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ const termo=norm(busca.trim());
+ let lista=GUIAS.filter(g=>(!termo||norm(g.palavra).includes(termo)||norm(g.titulo).includes(termo)||norm(g.cat).includes(termo)));
  if(!termo)lista=lista.filter(g=>aba==="novos"?g.novo:g.gratis);
  if(termo){const cats=[...new Set(lista.map(g=>g.cat))];
   $("#secoes").innerHTML=cats.map(c=>{const gs=lista.filter(g=>g.cat===c);
