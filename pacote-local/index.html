@@ -109,6 +109,7 @@
     footer a{display:inline-flex;align-items:center;min-height:44px}
     .micro a,.nota a,.diag a{display:inline-flex;align-items:center;min-height:44px}
   }
+.qp{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:24px}.qp-p{border:0;margin:14px 0;padding:0}.qp-p legend{font-weight:800;margin-bottom:8px}.qp-p label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--linha);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}.qp-p input{margin-top:4px;width:18px;height:18px;flex:none}.qp-res{margin-top:12px;font-size:1.02rem}.qp-res .cta{margin-top:10px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"Pacote Negócio Local — site, cardápio, bot no WhatsApp e plaquinha NFC","provider":{"@type":"Person","name":"Davi Rian","url":"https://tech.davirian.live/"},"areaServed":"Salvador, BA","url":"https://tech.davirian.live/pacote-local/","offers":[{"@type":"Offer","name":"Essencial","price":"79","priceCurrency":"BRL","description":"R$ 79/mês + R$ 297 de setup único. Página ou cardápio digital, botão de WhatsApp, 2 plaquinhas NFC e 1 ajuste de manutenção por mês."},{"@type":"Offer","name":"Completo","price":"129","priceCurrency":"BRL","description":"R$ 129/mês + R$ 450 de setup único. Tudo do Essencial + bot de atendimento no WhatsApp e 6 plaquinhas NFC."},{"@type":"Offer","name":"Premium","price":"199","priceCurrency":"BRL","description":"R$ 199/mês + R$ 697 de setup único. Tudo do Completo + 12 plaquinhas NFC, 1 vídeo curto por mês e suporte prioritário."}]}
@@ -179,6 +180,25 @@
           <h3>Tu só atendes quem quer comprar</h3>
           <p>No Completo e no Premium, o bot filtra a dúvida repetida e te entrega o cliente pronto; no Essencial, o botão da página chama direto no teu WhatsApp. A manutenção mensal cuida do resto.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTOTIPO grokbot/tech-prototipo: seletor de plano. Nao publicar sem OK do Davi. -->
+  <section id="qual-plano" aria-labelledby="qp-titulo">
+    <div class="wrap">
+      <div class="qp">
+        <h2 id="qp-titulo">Qual plano combina com teu negócio?</h2>
+        <p class="intro">Responde 2 perguntas e eu te mostro o plano com o preço fechado. Nada é enviado aqui.</p>
+        <fieldset class="qp-p"><legend>1. Queres que um bot responda teus clientes no WhatsApp, mesmo com a loja fechada?</legend>
+          <label><input type="radio" name="qp-bot" value="nao"> Não, o botão da página chamando meu WhatsApp já resolve</label>
+          <label><input type="radio" name="qp-bot" value="sim"> Sim, quero o bot atendendo 24 horas</label>
+        </fieldset>
+        <fieldset class="qp-p"><legend>2. Queres também 1 vídeo curto por mês do teu negócio e 12 plaquinhas NFC?</legend>
+          <label><input type="radio" name="qp-video" value="nao"> Não precisa</label>
+          <label><input type="radio" name="qp-video" value="sim"> Sim, quero</label>
+        </fieldset>
+        <div class="qp-res" id="qp-res" role="status" aria-live="polite"></div>
       </div>
     </div>
   </section>
@@ -355,6 +375,28 @@
 <script>
 window.dataLayer=window.dataLayer||[];dataLayer.push({event:'entrou',origem_site:'pacote_local',mundo:'tech'});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(h.indexOf('utm_source=')>-1||/wa\.me|chat\.whatsapp\.com/.test(h)){dataLayer.push({event:'cta_click',origem_site:'pacote_local',mundo:'tech',cta_id:a.getAttribute('data-track')||(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,60),destino:h.split('?')[0]});}},true);
+</script>
+<script>
+(function(){
+ var PLANOS={
+  essencial:{nome:"Essencial",preco:"R$ 297 de setup + R$ 79/mês",nota:"sem bot",wa:"https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Essencial%20do%20Pacote%20Neg%C3%B3cio%20Local."},
+  completo:{nome:"Completo",preco:"R$ 450 de setup + R$ 129/mês",nota:"com bot de atendimento",wa:"https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Completo%20do%20Pacote%20Neg%C3%B3cio%20Local."},
+  premium:{nome:"Premium",preco:"R$ 697 de setup + R$ 199/mês",nota:"com bot, 12 plaquinhas e 1 vídeo por mês",wa:"https://wa.me/5571996815876?text=Oi%2C%20Davi!%20Quero%20o%20plano%20Premium%20do%20Pacote%20Neg%C3%B3cio%20Local."}
+ };
+ function val(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:null}
+ function atualiza(){
+  var bot=val("qp-bot"),video=val("qp-video"),res=document.getElementById("qp-res");
+  if(!bot||!video){res.textContent="";return}
+  var k=video==="sim"?"premium":(bot==="sim"?"completo":"essencial");
+  var pl=PLANOS[k];
+  res.innerHTML="";
+  var ptxt=document.createElement("p");ptxt.innerHTML="Plano indicado: <b>"+pl.nome+"</b> ("+pl.nota+") — "+pl.preco+". Sem fidelidade.";
+  var a=document.createElement("a");a.className="cta";a.href=pl.wa;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Quero o "+pl.nome+" no WhatsApp";
+  res.appendChild(ptxt);res.appendChild(a);
+  try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:"prototipo_qual_plano",plano:k})}catch(e){}
+ }
+ document.querySelectorAll('#qual-plano input[type=radio]').forEach(function(i){i.addEventListener("change",atualiza)});
+})();
 </script>
 </body>
 </html>
